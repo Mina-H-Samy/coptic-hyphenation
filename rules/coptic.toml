@@ -414,7 +414,7 @@ meaning = "a base in ⲁ- with the pronoun ⲩ (they), before a vowel"
 anywhere = true
 only_after = true
 followed_by = ["vowel"]
-not_in = ["ⲙⲁⲩⲁⲧ", "ⲇⲁⲩⲓⲇ"]                     # ⲙ̀ⲙⲁⲩⲁⲧϥ "he alone", David
+not_in = ["ⲙⲁⲩⲁⲧ", "ⲙⲁⲩⲁⲩⲧ", "ⲇⲁⲩⲓⲇ"]           # ⲙ̀ⲙⲁⲩⲁⲧϥ "he alone" (also ⲙⲙⲁⲩⲁⲩⲧⲟⲩ), David
 
 [[prefix]]
 text = "ⲙ̀ⲡⲁⲕ"
