@@ -1,3 +1,4 @@
+import dataclasses
 import random
 import tomllib
 import unicodedata
@@ -135,6 +136,17 @@ class RulesFile(unittest.TestCase):
             self.assertIn(unit[0], rules.articles, unit)
             self.assertNotIn(unit, rules.syllabic, unit)
 
+
+
+class Overline(unittest.TestCase):
+    WORD = "ⲙ̀ⲡ\u0305ⲛ\u0305ⲁ\u0305ⲧⲓⲕⲟⲛ"
+
+    def test_the_break_after_a_run_stays_by_default(self):
+        self.assertEqual("ⲙ̀-ⲡ\u0305ⲛ\u0305ⲁ\u0305-ⲧⲓ-ⲕⲟⲛ", Hyphenator().hyphenate(self.WORD, "-"))
+
+    def test_block_after_removes_the_break_after_a_run(self):
+        rules = dataclasses.replace(load(), overline_blocks_after=True)
+        self.assertEqual("ⲙ̀-ⲡ\u0305ⲛ\u0305ⲁ\u0305ⲧⲓ-ⲕⲟⲛ", Hyphenator(rules).hyphenate(self.WORD, "-"))
 
 if __name__ == "__main__":
     unittest.main()
