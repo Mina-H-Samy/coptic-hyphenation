@@ -186,6 +186,14 @@
 ⲉ̀-ⲡⲓ-ϩⲙⲟⲧ
 ⲛ̀-ⲟⲩ-ⲛⲕⲟⲧ
 ⲛⲓ-ⲟⲩⲁϩ-ⲥⲁϩⲛⲓ
+# Proposed: ⲫⲏ and ⲛⲏ detach only before the relative ⲉ- or ⲁⲧ-; ⲫⲏⲟⲩⲓ
+# "heavens" is one stem.
+ⲛⲓ-ⲫⲏⲟⲩⲓ
+ⲉ̀-ⲛⲓ-ⲫⲏⲟⲩⲓ̀
+ϩⲁⲛ-ⲫⲏⲟⲩⲓ
+ⲫⲏ-ⲁⲑ-ⲛⲁⲩ
+ⲛⲏ-ⲉⲧ-ϣⲟⲡ
+ⲛⲏ-ⲉ̅ⲑ̅ⲩ̅
 # A ⲙ or ⲛ without a jinkim between two consonants is syllabic; after a vowel
 # it is not.
 ⲁϥ-ⲙⲧⲟⲛ
