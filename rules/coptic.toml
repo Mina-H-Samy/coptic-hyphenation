@@ -51,6 +51,7 @@ units = ["ⲙ̀", "ⲛ̀", "ⲉ̀", "ϣ̀", "ⲓ̀", "ⲁ̀"]
 text = "ⲡⲓ"
 meaning = "definite article, masculine singular"
 again = true
+not_in = ["ⲡⲓⲥⲣⲁⲏⲗ"]                         # ⲡ + Ἰσραήλ, as ⲉⲡⲓⲥ-ⲣⲁⲏⲗ
 
 [[prefix]]
 text = "ϯ"
