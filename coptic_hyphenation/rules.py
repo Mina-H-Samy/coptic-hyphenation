@@ -32,6 +32,7 @@ class Rules:
     apart: frozenset[str]
     sonorants: frozenset[str]
     overline_marks: frozenset[str]
+    overline_blocks_after: bool
     lone_consonants: bool
     min_before: int
     min_before_syllable: int
@@ -80,6 +81,7 @@ def load(path: Path = DEFAULT_RULES) -> Rules:
         apart=frozenset(pair for entry in data.get("apart", []) for pair in entry["pairs"]),
         sonorants=frozenset(data.get("sonorants", {}).get("letters", ())),
         overline_marks=frozenset(data.get("overline", {}).get("marks", ())),
+        overline_blocks_after=data.get("overline", {}).get("block_after", False),
         lone_consonants=data.get("lone_consonants", {}).get("allowed", True),
         min_before=minimums["before"],
         min_before_syllable=minimums["before_syllable"],

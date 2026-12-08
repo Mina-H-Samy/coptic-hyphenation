@@ -319,11 +319,12 @@ noun, ϧⲉⲛⲛⲓϫⲟⲙ. The same rules have to give sensible breaks in bot
   three quarters, because the rules that look at the word took some of their
   cases.
 - **D5.** No break inside an overlined run, or next to one (P6)? *Proposed:*
-  the onset rule (R4) makes none inside a run or next to one, since an
-  abbreviation is not divided into syllables and its letters are not the onset
-  of the next syllable (ⲛ̀-ⲓⲗ̅ⲏ̅ⲙ̅, ⲙ̀-ⲡ̅ⲛ̅ⲁ̅ⲧⲓ-ⲕⲟⲛ); a prefix or a syllabic unit
-  still breaks before one, at a morpheme boundary (ⲡⲓ-ⲡ̅ⲛ̅ⲁ̅, ⲛⲏ-ⲉ̅ⲑ̅ⲩ̅).
-  The marks are listed in the rules file (`[overline]`).
+  the onset rule (R4) makes no break inside a run or just before one, since an
+  abbreviation is not divided into syllables (ⲛ̀-ⲓⲗ̅ⲏ̅ⲙ̅, ⲑ̅ⲉ̅ⲕ̅ⲉ̅ⲗ̅); a break after a
+  run stays (ⲙ̀-ⲡ̅ⲛ̅ⲁ̅-ⲧⲓ-ⲕⲟⲛ), and a prefix or a syllabic unit still breaks before
+  one (ⲡⲓ-ⲡ̅ⲛ̅ⲁ̅). The marks are listed in the rules file (`[overline]`), where
+  `block_after = true` is a stricter variant that also blocks the break after a
+  run.
 - **D6.** Bohairic only, or Coptic as a whole? Sahidic marks a syllabic
   consonant with the superlinear stroke, the same character as the overline of
   an abbreviation.

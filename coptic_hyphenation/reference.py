@@ -201,8 +201,8 @@ class Hyphenator:
             and b >= prefix_length
             and b not in held
             and b not in inside_prefix
-            and b - 1 not in overlined
             and b not in overlined
+            and not (r.overline_blocks_after and b - 1 in overlined)
         }
         breaks = {b for b in breaks if n - b >= r.min_after and b not in after_article}
         if not r.lone_consonants:
