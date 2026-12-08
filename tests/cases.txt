@@ -92,6 +92,19 @@
 ⲉⲣⲉ-ⲧⲉⲛ-ⲉ̀-ϣⲱⲧ
 ⲙ̀-ⲡⲣⲉⲙ-ⲛ̀-ⲭⲏⲙⲓ
 ⲡⲓⲭⲣ︦ⲥ︦
+# Proposed for D5: the onset rule makes no break inside an overlined run or
+# just before one; a break after one stays, and a prefix or a syllabic unit
+# still breaks before one.
+ⲛ̀-ⲓⲗ̅ⲏ̅ⲙ̅
+ⲛ̀-ⲓⲗ̄ⲏ̄ⲙ̄
+ⲉⲓⲗ̅ⲏ̅ⲙ̅
+ⲙ̀-ⲡ̅ⲛ̅ⲁ̅-ⲧⲓ-ⲕⲟⲛ
+ⲙⲡⲛ︦ⲁ︦-ⲧⲓ-ⲕⲟⲛ
+ⲓⲗ̅ⲏ̅ⲙ̅-ⲧⲏⲣⲥ
+ⲑ̅ⲉ̅ⲕ̅ⲉ̅ⲗ̅
+ⲡⲓ-ⲡ̅ⲛ̅ⲁ̅
+ⲡⲉⲛ-ⲥ̅ⲱ̅ⲣ̅
+ⲛⲏ-ⲉ̅ⲑ̅ⲩ̅
 
 # Decided in this repository, 2026-11-22.
 # The jinkim makes ⲓ̀ and ⲁ̀ syllables by themselves too.

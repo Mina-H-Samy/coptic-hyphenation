@@ -631,6 +631,18 @@ letters = ["ⲙ", "ⲛ"]
 [lone_consonants]
 allowed = false
 
+# Abbreviations and numerals carry an overline across their letters (ⲡ̅ⲛ̅ⲁ̅,
+# ⲓ̅ⲥ̅, ⲫ︦ϯ︦). The onset rule makes no break inside an overlined run or just
+# before one: an abbreviation is not divided into syllables, and the letter
+# before it is not split off (ⲛ̀-ⲓⲗ̅ⲏ̅ⲙ̅, not ⲛ̀-ⲓ-ⲗ̅ⲏ̅ⲙ̅; ⲑ̅ⲉ̅ⲕ̅ⲉ̅ⲗ̅, not ⲑ̅ⲉ̅-ⲕ̅ⲉ̅ⲗ̅).
+# A break after a run stays (ⲙ̀-ⲡ̅ⲛ̅ⲁ̅-ⲧⲓ-ⲕⲟⲛ, ⲓⲗ̅ⲏ̅ⲙ̅-ⲧⲏⲣⲥ), and a prefix or a
+# syllabic unit still breaks before one (ⲡⲓ-ⲡ̅ⲛ̅ⲁ̅, ⲛⲏ-ⲉ̅ⲑ̅ⲩ̅); an onset break
+# before one is lost (ⲁⲡⲉⲛⲥ̅ⲱ̅ⲣ̅, ⲁϥⲉⲣⲣ̅ⲟ̅ⲉ̅). "block_after = true" is the strict variant,
+# which also blocks the break just after a run (proposed for D5).
+[overline]
+marks = ["\u0304", "\u0305", "\ufe26", "\ufe24", "\ufe25"]
+block_after = false
+
 [minimums]
 # Counted in units, not code points: ⲛ̀ counts as one.
 # Units before a break made by the onset rule.
