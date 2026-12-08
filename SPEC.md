@@ -95,7 +95,11 @@ and after it; before a consonant it may be written ⲙⲉⲑ. It wins over the
 article rule (R3). The possessives with a one-consonant possessor, ⲡⲉⲕ, ⲡⲉϥ,
 ⲡⲉⲥ, ⲧⲉⲕ, ⲧⲉϥ, ⲧⲉⲥ, ⲛⲉⲕ, ⲛⲉϥ, ⲛⲉⲥ, keep the possessor before a consonant,
 wherever they stand; they add a break only after themselves, because the same
-letters also end the relative ⲉⲧⲉ- with a pronoun. The relative converter ⲉⲧ-
+letters also end the relative ⲉⲧⲉ- with a pronoun. Before a vowel, ⲡⲉⲕ, ⲡⲉϥ,
+ⲧⲉⲕ, ⲧⲉϥ, ⲛⲉⲕ and ⲛⲉϥ keep the possessor too, but only at the start of a word or
+a stem, as ⲡⲉⲛ- does (ⲡⲉⲕ-ⲓⲱⲧ, ⲙ̀-ⲡⲉϥ-ⲓⲱⲧ, ⲛⲉⲕ-ⲉⲛ-ⲧⲟⲗⲏ); not ⲡⲉⲥ, ⲧⲉⲥ or
+ⲛⲉⲥ, because before a vowel ⲥ more often begins the noun after the article ⲡⲉ-,
+ⲧⲉ-, ⲛⲉ- (ⲡⲉ-ⲥⲱ-ⲧⲏⲣ, ⲧⲉ-ⲥⲱⲛⲓ) or a native stem (ⲉⲑ-ⲛⲉ-ⲥⲱⲥ). The relative converter ⲉⲧ-
 before a consonant, written ⲉⲑ- before some, keeps its ⲧ wherever it stands,
 also adding a break only after itself; not inside ⲙⲉⲧ, and ⲉⲑ not before ⲣ,
 where ⲉⲑⲣⲉ- is ⲉ + the causative ⲑⲣⲉ-. The causative with the pronoun ⲕ or ⲥ,
