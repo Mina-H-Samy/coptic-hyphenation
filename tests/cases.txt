@@ -28,7 +28,6 @@
 
 # A prefix breaks where nothing else would.
 ⲛⲏ-ⲉⲧⲭⲏ
-ⲫⲏ-ⲉ-ⲑⲟⲩⲁⲃ
 
 # A consonant run gives the next syllable the longest onset that may start one.
 ⲡⲓ-ⲭⲣⲓ-ⲥⲧⲟⲥ
@@ -45,7 +44,6 @@
 ⲛⲉⲙ
 ϧⲉⲛ
 ⲁⲙⲏⲛ
-ⲉⲑⲟⲩⲁⲃ
 
 # Running text.
 ⲡⲓ-ⲕⲁϩⲓ, ⲡⲓ-ⲕⲁϩⲓ.
@@ -168,6 +166,17 @@
 ⲉⲧ-ϯⲥⲃⲱ
 ⲛⲏ-ⲉⲧ-ⲫⲱ-ϣⲉⲛ
 ⲉⲑⲣⲉϥ-ϣⲱⲡⲓ
+# Proposed: the relative written ⲉⲑ before ⲟⲩ keeps its ⲑ, as before a
+# consonant (ⲉⲑ-ⲛⲏⲟⲩ); not in ⲑⲟⲩⲱⲧ= "gather".
+ⲉⲑ-ⲟⲩⲁⲃ
+ⲫⲏ-ⲉⲑ-ⲟⲩⲁⲃ
+ⲛⲏ-ⲉⲑ-ⲟⲩⲁⲃ
+ⲙ̀-ⲫⲏ-ⲉⲑ-ⲟⲩⲁⲃ
+ⲡⲉⲑ-ⲟⲩⲁⲃ
+ⲡⲓ-ⲉⲑ-ⲟⲩⲁⲃ
+ⲛⲏ-ⲉⲑ-ⲟⲩⲱⲛϩ
+ⲉⲑ-ⲟⲩⲱⲙ
+ⲉⲕⲉ-ⲑⲟⲩⲱ-ⲧⲟⲩ
 ⲡⲉ-ⲧⲣⲟⲥ
 # ⲁⲧ- "without" detaches at the start of a word or a stem.
 ⲁⲧ-ϭⲛⲉ
