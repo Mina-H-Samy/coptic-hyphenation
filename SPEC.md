@@ -106,6 +106,14 @@ a break only after itself.
 > ⲙ̀-ⲡⲉⲥ-ⲃⲓⲟⲥ, ⲛ̀-ⲛⲉⲥ-ⲡⲩⲗⲏ; ⲉⲧ-ⲥⲙⲟⲩ, ⲛⲏ-ⲉⲧ-ⲥϩⲟⲩⲟⲣⲧ, ⲡⲉⲧ-ⲥϣⲉ, ⲛⲏ-ⲉⲧ-ⲫⲱ-ϣⲉⲛ;
 > ⲉⲑⲣⲉⲥ-ⲙⲓⲥⲓ; but ⲉⲧⲉϥ-ⲛⲁ-ⲑⲁ-ⲙⲓⲟϥ, ⲉⲑⲣⲉϥ-ϣⲱⲡⲓ
 
+The pronoun ⲧⲉⲛ "you (plural)" after a base or a possessive ending in ⲉ (ⲉⲣⲉ-,
+ⲁⲣⲉ-, ⲧⲉ-, ⲛⲧⲉ-, ⲡⲉ-, ⲛⲉ-) keeps its ⲛ before a vowel, as before a consonant,
+adding a break only after itself; not after ⲛⲧⲉ "of" or after the relative ⲉⲧⲉ-
+where no consonant precedes it, and not before the possessive pronoun ⲛⲟⲩ=
+(ⲛⲏ-ⲉⲧⲉ-ⲛⲟⲩⲓ).
+
+> ⲉⲣⲉ-ⲧⲉⲛ-ⲁ-ⲣⲉϩ, ⲡⲉ-ⲧⲉⲛ-ⲓⲱⲧ, ⲧⲉ-ⲧⲉⲛ-ⲉⲙⲓ; but ⲛⲧⲉ-ⲛⲁ-ϣⲏⲣⲓ
+
 A Greek word or name that holds the same letters is listed with its prefix as
 an exception, and breaks as if the prefix were not there: ϯ-ⲙⲉ-ⲧⲁ-ⲛⲟⲓⲁ,
 ⲉⲩ-ⲙⲉ-ⲧⲁ-ⲗⲩⲙ-ⲯⲓⲥ, ⲁⲥⲧⲏⲣ, ⲁⲥⲡⲁ-ⲍⲉ-ⲥⲑⲉ, ⲡⲉ-ⲧⲣⲟⲥ, ⲛ̀-ⲉ-ⲧⲁ-ⲥⲙⲟⲥ.

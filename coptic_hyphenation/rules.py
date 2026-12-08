@@ -16,6 +16,7 @@ class Prefix:
     only_after: bool = False
     again: bool = False
     again_followed_by: tuple[Slot, ...] | None = None
+    preceded_by: tuple[Slot, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -69,6 +70,7 @@ def load(path: Path = DEFAULT_RULES) -> Rules:
                 p.get("only_after", False),
                 p.get("again", False),
                 tuple(_slot(s) for s in p["again_followed_by"]) if "again_followed_by" in p else None,
+                tuple(_slot(s) for s in p.get("preceded_by", ())),
             )
             for p in data["prefix"]
         ),
