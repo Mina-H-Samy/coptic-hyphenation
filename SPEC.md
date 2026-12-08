@@ -6,7 +6,11 @@ the decisions of 2026-11-20: ⲉ̀ and ϣ̀ as syllabic units, the prefix ⲉ be
 article, the article rule (R3) and the rule that no piece is left without a
 vowel (R6); and of 2026-11-22: ⲓ̀ and ⲁ̀ as syllabic units, an article written
 with a jinkim kept with its noun, ⲙⲉⲧ, the possessives and the pronoun after a
-conjugation base (R2), and the first decided onset pairs (R4). It is not yet the
+conjugation base (R2), the first decided onset pairs (R4), and the first rules
+that look at the word: the relative ⲉⲧ-, ⲁⲧ- "without", articles at the start
+of a stem, more conjugation bases with their pronoun (R2), a ⲙ or ⲛ between
+consonants, six more onset pairs, and the pairs that depend on the word (R4).
+It is not yet the
 proposed standard: section 7 lists the decisions still open, and section 6 the
 problems they have to settle.
 
@@ -61,15 +65,29 @@ stands and more follows, a break may fall after it, with one unit before the
 break (R5), and R4 makes no break inside it. There are two kinds.
 
 *At the start of a word*: the articles ⲡⲓ, ϯ, ⲛⲓ, ⲟⲩ, ϩⲁⲛ, ⲫⲏ, ⲛⲏ, the
-possessives ⲡⲉⲛ, ⲧⲉⲛ, ⲛⲉⲛ, and a conjugation base with the pronoun ⲕ or ⲥ (ⲁⲕ,
-ⲁⲥ, ⲉⲕ, ⲉⲥ, ϣⲁⲕ, ϣⲁⲥ, ⲛⲁⲕ, ⲛⲁⲥ, ⲉⲧⲁⲕ, ⲉⲧⲁⲥ) before a consonant, which keeps
-the pronoun with its base. Only the longest that matches counts. The
-preposition ⲉ written without its jinkim is a prefix only before ⲡ or ⲫ and a
-consonant, where it can only be ⲉ + article: before ⲧ or ⲑ an unmarked ⲉⲧ- or
-ⲉⲑ- is nearly always the relative or ⲉⲑⲃⲉ.
+possessives ⲡⲉⲛ, ⲧⲉⲛ, ⲛⲉⲛ, the relative ⲑⲏ before the relative ⲉ-, ⲁⲧ-
+"without" before a consonant (written ⲁⲑ before some, but ⲁⲑⲣ is ⲁ + the
+causative ⲑⲣⲉ-), and a conjugation base with the pronoun ⲕ or ⲥ before a
+consonant, which keeps the pronoun with its base: ⲁⲕ, ⲁⲥ, ⲉⲕ, ⲉⲥ, ϣⲁⲕ, ϣⲁⲥ,
+ⲛⲁⲕ, ⲛⲁⲥ, ⲉⲧⲁⲕ, ⲉⲧⲁⲥ, the jussive ⲙⲁⲣⲉⲕ, ⲙⲁⲣⲉⲥ, the circumstantial ⲉ̀ⲁⲕ, ⲉ̀ⲁⲥ
+(also written ⲉⲁⲕ, ⲉⲁⲥ), ⲉ̀ⲛⲁⲕ, ⲉ̀ⲛⲁⲥ, ⲉ̀ϣⲁⲕ, ⲉ̀ϣⲁⲥ, and the negative ⲙ̀ⲡⲁⲕ,
+ⲙ̀ⲡⲁⲥ. Only the longest that matches
+counts. The preposition ⲉ written without its jinkim is a prefix only before ⲡ
+or ⲫ and a consonant, where it can only be ⲉ + article: before ⲧ or ⲑ an
+unmarked ⲉⲧ- or ⲉⲑ- is nearly always the relative or ⲉⲑⲃⲉ.
 
-> ⲡⲓ-ⲕⲁϩⲓ, ϩⲁⲛ-ⲙⲏϣ, ⲡⲉⲛ-ⲓⲱⲧ (never ⲡⲉ-ⲛⲓⲱⲧ), ⲛⲏ-ⲉⲧⲭⲏ, ⲉ-ⲡϣⲱⲓ, ⲉ-ⲫⲙⲁ,
-> ⲁⲕ-ⲗⲉⲥ, ⲁⲥ-ⲧⲱⲛⲥ, ⲉⲧⲁⲥ-ⲕⲏⲛ; but ⲉⲑ-ⲛⲏⲟⲩ
+> ⲡⲓ-ⲕⲁϩⲓ, ϩⲁⲛ-ⲙⲏϣ, ⲡⲉⲛ-ⲓⲱⲧ (never ⲡⲉ-ⲛⲓⲱⲧ), ⲛⲏ-ⲉⲧⲭⲏ, ⲑⲏ-ⲉⲧ-ϣⲟⲡ, ⲉ-ⲡϣⲱⲓ,
+> ⲉ-ⲫⲙⲁ, ⲁⲧ-ϭⲛⲉ, ⲁⲕ-ⲗⲉⲥ, ⲁⲥ-ⲧⲱⲛⲥ, ⲉⲧⲁⲥ-ⲕⲏⲛ, ⲙⲁⲣⲉⲥ-ϩⲱⲧⲡ, ⲉ̀-ⲁⲥ-ⲧⲟⲩⲃⲟ,
+> ⲙ̀-ⲡⲁⲥ-ⲧⲁⲕⲟ; but ⲉⲑ-ⲛⲏⲟⲩ, ⲑⲏ-ⲛⲟⲩ
+
+*At the start of a stem*: the articles and possessives above (not ϯ), and ⲑⲏ,
+ⲁⲧ-, ⲉⲧⲁⲕ and ⲉⲧⲁⲥ, also detach right after a syllabic unit or another prefix,
+as they would at the start of a word; ⲟⲩ only before a consonant there, because before a vowel it
+also begins native stems (ⲟⲩⲱⲛϩ, ⲟⲩⲁϩⲥⲁϩⲛⲓ). After ⲛ̀, ⲙ̀ or ⲉ̀ the article ϯ
+stays with its noun instead (R3).
+
+> ⲙ̀-ⲡⲓ-ϣϫⲉ, ⲛ̀-ϩⲁⲛ-ϣϣⲏⲛ, ⲛ̀-ⲛⲏ-ⲉⲑ-ⲙⲟϣⲓ, ⲙ̀-ⲡⲉⲛ-ⲓⲱⲧ, ⲛ̀-ⲁⲧ-ⲙⲡϣⲁ, ⲡⲓ-ⲁⲧ-ⲫⲱⲛϩ,
+> ⲟⲩ-ⲙⲉⲧ-ⲁⲧ-ⲙⲡϣⲁ, ⲛ̀-ⲁⲧ-ϣⲥⲁϫⲓ, ⲑⲏ-ⲉⲧⲁⲥ-ⲙⲓⲥⲓ; but ⲛⲓ-ⲟⲩⲁϩ-ⲥⲁϩⲛⲓ, ⲛ̀-ϯⲡⲁⲣ-ⲑⲉ-ⲛⲟⲥ
 
 *Anywhere in a word*: ⲙⲉⲧ, the prefix of abstract nouns, is a syllable of its
 own wherever it stands, before a consonant or a vowel, with a break before it
@@ -77,14 +95,20 @@ and after it; before a consonant it may be written ⲙⲉⲑ. It wins over the
 article rule (R3). The possessives with a one-consonant possessor, ⲡⲉⲕ, ⲡⲉϥ,
 ⲡⲉⲥ, ⲧⲉⲕ, ⲧⲉϥ, ⲧⲉⲥ, ⲛⲉⲕ, ⲛⲉϥ, ⲛⲉⲥ, keep the possessor before a consonant,
 wherever they stand; they add a break only after themselves, because the same
-letters also end the relative ⲉⲧⲉ- with a pronoun.
+letters also end the relative ⲉⲧⲉ- with a pronoun. The relative converter ⲉⲧ-
+before a consonant, written ⲉⲑ- before some, keeps its ⲧ wherever it stands,
+also adding a break only after itself; not inside ⲙⲉⲧ, and ⲉⲑ not before ⲣ,
+where ⲉⲑⲣⲉ- is ⲉ + the causative ⲑⲣⲉ-. The causative with the pronoun ⲕ or ⲥ,
+ⲑⲣⲉⲕ and ⲑⲣⲉⲥ, keeps its pronoun before a consonant, wherever it stands, adding
+a break only after itself.
 
 > ⲉϯ-ⲙⲉⲧ-ⲣⲱⲙⲓ, ϯ-ⲙⲉⲧ-ⲟⲩⲣⲟ, ⲟⲩ-ⲙⲉⲧ-ⲁⲧ-ⲥⲃⲱ, ⲛ̀-ϯ-ⲙⲉⲑ-ⲙⲏⲓ; ⲡⲉⲕ-ⲗⲁⲟⲥ,
-> ⲙ̀-ⲡⲉⲥ-ⲃⲓⲟⲥ, ⲛ̀-ⲛⲉⲥ-ⲡⲩⲗⲏ; but ⲉⲧⲉϥ-ⲛⲁ-ⲑⲁ-ⲙⲓⲟϥ
+> ⲙ̀-ⲡⲉⲥ-ⲃⲓⲟⲥ, ⲛ̀-ⲛⲉⲥ-ⲡⲩⲗⲏ; ⲉⲧ-ⲥⲙⲟⲩ, ⲛⲏ-ⲉⲧ-ⲥϩⲟⲩⲟⲣⲧ, ⲡⲉⲧ-ⲥϣⲉ, ⲛⲏ-ⲉⲧ-ⲫⲱ-ϣⲉⲛ;
+> ⲉⲑⲣⲉⲥ-ⲙⲓⲥⲓ; but ⲉⲧⲉϥ-ⲛⲁ-ⲑⲁ-ⲙⲓⲟϥ, ⲉⲑⲣⲉϥ-ϣⲱⲡⲓ
 
 A Greek word or name that holds the same letters is listed with its prefix as
 an exception, and breaks as if the prefix were not there: ϯ-ⲙⲉ-ⲧⲁ-ⲛⲟⲓⲁ,
-ⲉⲩ-ⲙⲉ-ⲧⲁ-ⲗⲩⲙ-ⲯⲓⲥ, ⲁⲥⲧⲏⲣ, ⲁⲥⲡⲁ-ⲍⲉⲥⲑⲉ.
+ⲉⲩ-ⲙⲉ-ⲧⲁ-ⲗⲩⲙ-ⲯⲓⲥ, ⲁⲥⲧⲏⲣ, ⲁⲥⲡⲁ-ⲍⲉ-ⲥⲑⲉ, ⲡⲉ-ⲧⲣⲟⲥ, ⲛ̀-ⲉ-ⲧⲁ-ⲥⲙⲟⲥ.
 
 **R3. Articles.** When the consonants that follow a syllabic unit or a
 word-initial prefix begin with a one-letter article, they all go with the next
@@ -115,7 +139,14 @@ otherwise only the last one. Consonants at the start or end of a word give no
 break, and two vowels side by side are never separated.
 
 > ⲓⲏ-ⲥⲟⲩⲥ, ⲡⲓ-ⲭⲣⲓ-ⲥⲧⲟⲥ (ⲭⲣ, ⲥⲧ are onsets), ⲁⲗ-ⲗⲏ-ⲗⲟⲩⲓⲁ (ⲗⲗ is not),
-> ⲡⲓ-ⲡⲛⲉⲩⲙⲁ, ⲧⲉ-ⲧⲉⲛ-ϣⲧⲉ-ⲙⲉⲣ-ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉⲥⲑⲉ
+> ⲡⲓ-ⲡⲛⲉⲩⲙⲁ, ⲧⲉ-ⲧⲉⲛ-ϣⲧⲉ-ⲙⲉⲣ-ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉ-ⲥⲑⲉ
+
+A ⲙ or ⲛ without a jinkim between two consonants is syllabic, as if it had its
+jinkim: in a run of three or more consonants whose last two are not a listed
+pair, the next syllable takes the last two when the first of them is ⲙ or ⲛ.
+After a vowel the sonorant ends the syllable as before.
+
+> ⲁϥ-ⲙⲧⲟⲛ, ⲉⲣ-ⲙⲕⲁϩ, ϣⲉⲡ-ⲙⲕⲁϩ, ⲁϥ-ⲛⲕⲟⲧ, ⲣⲉⲙ-ⲛϫⲱⲓⲗⲓ; but ⲁϥⲉⲙ-ⲧⲟⲛ, ⲁⲛ-ⲕⲟⲧ
 
 The onset list is in the rules file. It was started from nothing on
 2026-11-20, and on 2026-11-22 every pair was weighed by where the morphemes
@@ -128,13 +159,32 @@ end of what precedes), inside a Greek morpheme *together* if a Greek word can
 begin with the pair, and inside a native one where a compound prefix such as
 ⲙⲉⲧ, ⲣⲉϥ, ⲁⲧ, ϫⲓⲛ, ⲉⲣ ends or where it splits into two morphemes that occur on
 their own, else *apart* for a run of two. A pair is listed when three quarters
-of its cases want it together. That gives 57 pairs in four groups: the article
+of its cases want it together. That gives 58 pairs in four groups: the article
 ⲡ, ⲫ or ⲧ with its noun (ⲉⲣⲉ-ⲡϭⲟⲓⲥ), ϯ with what follows (ⲁⲩ-ϯϩⲟ), the start of
 a native stem (ⲛⲉⲕ-ϣⲫⲏⲣ, ⲁϥ-ϫⲫⲉ, ⲉⲧⲁϥ-ⲑⲣⲉ), and a Greek onset (ⲡⲓ-ⲡⲣⲟ-ⲫⲏ-ⲧⲏⲥ,
-ϯ-ⲉⲕ-ⲕⲗⲏ-ⲥⲓⲁ, ⲁⲛ-ⲇⲣⲉⲁⲥ). A pair at a quarter or less is apart, and stays off
-the list. The 49 in between depend on the word (D4); of them, ⲥⲧ and ⲥⲕ stay on
-the list as *pinned* until then. A consonant carrying a mark is never part of
-an onset.
+ϯ-ⲉⲕ-ⲕⲗⲏ-ⲥⲓⲁ, ⲁⲛ-ⲇⲣⲉⲁⲥ, ⲡⲉ-ⲧⲣⲟⲥ). Ten more passed once the rules that look at
+the word had taken their share. Six are listed, ⲥⲙ, ⲥⲛ, ⲥⲭ, ⲥϩ, ⲥⲗ and ϩⲗ
+(ϭⲓ-ⲥⲙⲟⲩ, ⲡⲓ-ⲥⲛⲟϥ, ⲧⲁ-ⲥϩⲓⲙⲓ, ⲡⲓ-ⲡⲁ-ⲥⲭⲁ, ⲉⲣ-ϩⲗⲓ), with the bases of R2 that
+keep the pronoun ⲥ out of them. Four are decided apart: ⲡⲥ, ⲧⲗ, ⲧⲛ and ⲧⲙ pass
+only on Coptic SCRIPTORIUM's preposition joined to an article and its noun
+(P8), and in the private corpus they make most of the words they change worse
+(ⲛ̀-ⲥⲟⲡ-ⲥⲉⲡ, ⲥⲗⲁⲧ-ⲗⲉⲧ). A pair at a quarter or less is apart, and stays off
+the list. A consonant carrying a mark is never part of an onset.
+
+The 34 pairs in between depend on the word, and were decided by reading every
+word of the private corpus whose breaks they change. A listed pair may name the
+words, or parts of words, in which it is not kept together, or the only ones in
+which it is. Fourteen are listed for every word but a few: ⲥⲑ, ⲡⲧ, ⲕⲣ, ⲥⲫ, ⲅⲣ,
+ⲫⲑ, which begin Greek words (ⲍⲉ-ⲥⲑⲉ, ⲃⲁ-ⲡⲧⲓ-ⲥⲙⲁ, but native ⲧⲁⲥ-ⲑⲟϥ and
+ϣⲟⲡ-ⲧⲉⲛ, and ⲡⲣⲟⲥ-ⲫⲟⲣⲁ); ⲡϣ, ⲧϩ, ⲫⲙ, ⲫⲗ, mostly the article with its noun
+(ϫⲉⲙ-ⲡϣⲓⲛⲓ, ϧⲁ-ⲧϩⲏ, ⲉⲣ-ⲫⲙⲉⲩⲓ, but ⲕⲁⲧ-ϩⲏⲧ); and ϧⲣ, ϣϣ, ϣϫ, ϣⲛ, which begin
+native stems, with ϣ- "can" going with its verb (ⲡⲟⲩ-ϧⲣⲱⲟⲩ, ⲛⲁ-ϣϫⲉⲙ-ϫⲟⲙ, but
+ⲫⲁϧⲣⲓ, ϣⲁϣⲛⲓ). Nine are listed only at the start of named stems: ϩⲙ, ϭⲛ, ⲧⲥ,
+ⲑⲙ, ⲥⲣ, ϧⲙ, ϣⲣ in native ones (ϣⲉⲡ-ϩⲙⲟⲧ but ⲛⲁϩ-ⲙⲉϥ, ⲁϥ-ⲧⲥⲁⲃⲟ but ⲧⲁⲧ-ⲥⲓ),
+ⲭⲛ and ⲃⲇ in Greek ones (ⲛ̀-ⲗⲩ-ⲭⲛⲓⲁ but ⲙ̀-ⲡⲁⲭ-ⲛⲁⲩ). Eleven are apart: ⲙⲙ, ⲙⲕ,
+ⲙⲡ, ⲙⲧ, ⲙⲗ, since a ⲙ after a vowel closes its syllable (ϭⲓⲙ-ⲕⲁϩ, ⲣⲟⲙ-ⲡⲓ),
+and ⲧⲧ, ⲧⲡ, ⲧⲕ, ⲧϫ, ⲛⲅ, ⲡⲫ (ⲥⲟⲧ-ⲧⲉⲛ, ⲁⲧ-ⲕⲓⲙ, ⲥⲩⲛ-ⲅⲉ-ⲛⲏⲥ). ⲥⲧ and ⲥⲕ stay on
+the list as *pinned* until they are weighed the same way (D4).
 
 **R5. Minimums.** Counted in units:
 
@@ -184,8 +234,9 @@ the old list, most of them exactly this (ϥⲛ, ⲡϫ, ⲡϣ, ⲡϭ). The other 
 in the Coptic Compass dictionary: it is ⲡⲉϥ-, ⲁϥ- and the like joined to a
 stem, and it gives ⲙ̀-ⲡⲉ-ϥⲗⲟ-ⲅⲟⲥ where the word is ⲙ̀ⲡⲉϥ-ⲗⲟⲅⲟⲥ. Stems that do
 begin with an unlisted pair break wrongly: ϫⲫⲟ "beget" gives Ⲁⲥϫ-ⲫⲟϥ for
-Ⲁⲥ-ϫⲫⲟϥ (139 words contain ϫⲫ). *Settled 2026-11-22 for 57 pairs* (R4);
-49 remain (D4).
+Ⲁⲥ-ϫⲫⲟϥ (139 words contain ϫⲫ). *Settled 2026-11-22* (R4): 89 pairs are
+listed, 23 of them only in some words, and 15 are decided apart; ⲥⲧ and ⲥⲕ
+remain (D4).
 
 The corpora cannot settle the list by counting. Editions write the same stems
 with and without a jinkim on the first letter: in the Coptic SCRIPTORIUM texts
@@ -198,8 +249,12 @@ inside one morpheme, opening one, or straddling a morpheme boundary.
 
 **P3. Morphemes inside the word.** R2 knew only word-opening prefixes, and
 others broke by syllable: ⲙⲉ-ⲧⲟⲩⲣⲟ (morphemes ⲙⲉⲧ-ⲟⲩⲣⲟ), ⲣⲉ-ϥⲉⲣ-ⲛⲟⲃⲓ
-(ⲣⲉϥ-ⲉⲣ-ⲛⲟⲃⲓ). *Settled 2026-11-22 for ⲙⲉⲧ and the possessives* (R2: ϯ-ⲙⲉⲧ-ⲟⲩⲣⲟ,
-ⲡⲉⲕ-ⲗⲁⲟⲥ). Other inner morphemes, such as ⲣⲉϥ-, still break by syllable.
+(ⲣⲉϥ-ⲉⲣ-ⲛⲟⲃⲓ). *Settled 2026-11-22 for ⲙⲉⲧ, the possessives, the relative ⲉⲧ-,
+ⲁⲧ- and the articles at the start of a stem* (R2: ϯ-ⲙⲉⲧ-ⲟⲩⲣⲟ, ⲡⲉⲕ-ⲗⲁⲟⲥ,
+ⲛⲏ-ⲉⲧ-ⲥϩⲟⲩⲟⲣⲧ, ⲡⲓ-ⲁⲧ-ⲫⲱⲛϩ, ⲙ̀-ⲡⲓ-ϣϫⲉ). Other inner morphemes, such as ⲣⲉϥ- and
+ϣⲉⲡ-, still break by syllable. Before a vowel the article ⲟⲩ also splits native
+stems that begin with ⲟⲩ at the start of a word (ⲟⲩ-ⲱⲛϩ, ⲟⲩ-ⲁϩ-ⲥⲁϩⲛⲓ): 55 of
+the 137 such words of the private corpus that Coptic SCRIPTORIUM divides.
 
 **P4. Greek loanwords.** Greek onsets such as ⲫⲑ, ⲥⲫ, ⲥⲭ, ⲅⲛ are missing,
 and R4 never keeps three consonants together, so ⲁⲣⲓⲥⲫⲣⲁⲅⲓⲍⲓⲛ breaks as
@@ -234,9 +289,13 @@ noun, ϧⲉⲛⲛⲓϫⲟⲙ. The same rules have to give sensible breaks in bot
   (R3), ϯ included (ⲛ̀-ϯⲡⲁⲣ-ⲑⲉ-ⲛⲟⲥ), and a one-letter subject pronoun with what
   precedes. *Decided 2026-11-22:* ⲙⲉⲧ is its own syllable everywhere and wins
   over the article rule (ⲛ̀-ϯ-ⲙⲉⲑ-ⲙⲏⲓ); a possessive keeps its possessor, and a
-  conjugation base at a word's start keeps its pronoun (R2). Still open: the
-  other kinds of lone letter (prepositions, negations, object pronouns), and
-  inner morphemes other than ⲙⲉⲧ (P3).
+  conjugation base at a word's start keeps its pronoun (R2). Also decided
+  2026-11-22: the relative ⲉⲧ- keeps its ⲧ wherever it stands, ⲁⲧ- and the
+  articles detach at the start of a stem, more bases keep their pronoun ⲕ or ⲥ
+  (ⲑⲣⲉⲕ, ⲙⲁⲣⲉⲕ, ⲉ̀ⲁⲕ, ⲉ̀ⲛⲁⲕ, ⲉ̀ϣⲁⲕ, ⲙ̀ⲡⲁⲕ and their ⲥ forms; R2), and a ⲙ or ⲛ
+  between consonants is syllabic (R4). Still open: the other kinds of lone
+  letter (prepositions, negations, object pronouns), the other inner morphemes
+  such as ⲣⲉϥ- (P3), and ⲟⲩ before a vowel at the start of a word (P3).
 - **D2.** Is a letter with a jinkim always a syllable by itself (P5)?
   *Decided:* yes for ⲉ̀ and ϣ̀ (2026-11-20), and for ⲓ̀ and ⲁ̀ (2026-11-22), at
   the cost of a Greek word such as ⲧⲁ̀-ⲣⲭⲏ (P4). On an article (ⲡ̀, ⲫ̀, ⲧ̀,
@@ -245,14 +304,20 @@ noun, ϧⲉⲛⲛⲓϫⲟⲙ. The same rules have to give sensible breaks in bot
   plain mark.
 - **D3.** Greek onsets (P4): for every word, or only for known loanwords? A
   pattern file cannot tell a loanword from a native word except by listing
-  stems.
+  stems. *Settled pair by pair so far (2026-11-22):* a pair that native words
+  rarely hold is listed for every word, with the native exceptions named
+  (ⲥⲑ, ⲡⲧ, ⲕⲣ, ⲥⲫ, ⲅⲣ, ⲫⲑ); one they often hold is listed only in named Greek
+  stems (ⲭⲛ, ⲃⲇ). Still open for ⲥⲧ and ⲥⲕ.
 - **D4.** *Decided 2026-11-20:* the onset list is rebuilt from nothing, pair
   by pair, from how each pair sits in Coptic SCRIPTORIUM's morpheme divisions
   (P2). *Decided 2026-11-22:* 57 pairs together and the rest apart, by the
-  method in R4. Still open: 49 pairs that depend on the word, which no bare
-  pair can settle: ⲥ is a pronoun in ⲁⲥ-ⲙⲟⲩ but starts a stem in ϭⲓ-ⲥⲙⲏ; ⲧ ends
-  ⲉⲧ- or ⲁⲧ- but is the article in ⲧⲥⲁⲣⲝ; Greek ⲭⲣⲓ-ⲥⲧⲟⲥ but native ⲙⲉⲥ-ⲧⲉ. They
-  wait for rules that look at the word.
+  method in R4, then ⲧⲣ once the relative ⲉⲧ- had its own rule (D1), then ⲥⲙ,
+  ⲥⲛ, ⲥⲭ, ⲥϩ, ⲥⲗ and ϩⲗ together and ⲡⲥ, ⲧⲗ, ⲧⲛ, ⲧⲙ apart, then the 34 pairs
+  that depend on the word, by the words they hold them in (R4). Still open:
+  ⲥⲧ and ⲥⲕ, pinned together, where Greek ⲭⲣⲓ-ⲥⲧⲟⲥ meets native ⲙⲉⲥ-ⲧⲉ (D3);
+  and ten listed pairs, such as ϯⲛ, ϯϫ, ϩⲃ and ⲫⲣ, that now come out below
+  three quarters, because the rules that look at the word took some of their
+  cases.
 - **D5.** No break inside an overlined run, or next to one (P6)?
 - **D6.** Bohairic only, or Coptic as a whole? Sahidic marks a syllabic
   consonant with the superlinear stroke, the same character as the overline of

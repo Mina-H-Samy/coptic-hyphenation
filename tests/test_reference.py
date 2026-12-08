@@ -1,9 +1,11 @@
 import random
+import tomllib
 import unicodedata
 import unittest
 from pathlib import Path
 
 from coptic_hyphenation import SOFT_HYPHEN, Hyphenator, hyphenate, load, units
+from coptic_hyphenation.rules import DEFAULT_RULES
 
 CASES = Path(__file__).with_name("cases.txt")
 
@@ -18,6 +20,14 @@ class PinnedCases(unittest.TestCase):
         for expected in cases():
             with self.subTest(expected=expected):
                 self.assertEqual(expected, hyphenate(expected.replace("-", ""), "-"))
+
+    def test_the_cases_in_the_rules_file(self):
+        data = tomllib.loads(DEFAULT_RULES.read_text(encoding="utf-8"))
+        for table in ("prefix", "onsets", "apart"):
+            for entry in data.get(table, []):
+                for expected in entry.get("cases", []):
+                    with self.subTest(table=table, expected=expected):
+                        self.assertEqual(expected, hyphenate(expected.replace("-", ""), "-"))
 
     def test_vowel_sequences_are_never_split(self):
         for word, sequence in [("ⲟⲩⲱⲟⲩ", "ⲟⲩ"), ("ⲙ̀ⲙⲱⲟⲩ", "ⲱⲟⲩ"), ("ⲛⲓⲫⲏⲟⲩⲓ", "ⲟⲩⲓ")]:
@@ -94,6 +104,18 @@ class RulesFile(unittest.TestCase):
             self.assertEqual(2, len(units(pair)), pair)
             for unit in units(pair):
                 self.assertEqual("consonant", h.kind(unit), pair)
+        data = tomllib.loads(DEFAULT_RULES.read_text(encoding="utf-8"))
+        listed = [pair for entry in data["onsets"] for pair in entry["pairs"]]
+        self.assertEqual(len(listed), len(set(listed)))
+        for entry in data["onsets"]:
+            for word in entry.get("only_in", []) + entry.get("not_in", []):
+                self.assertTrue(any(pair in word for pair in entry["pairs"]), word)
+            if "only_in" in entry:
+                for pair in entry["pairs"]:
+                    self.assertTrue(rules.onset_contexts[pair][0], pair)
+        for pair in rules.apart:
+            self.assertEqual(2, len(units(pair)), pair)
+            self.assertNotIn(pair, rules.onsets, pair)
         for unit in rules.syllabic:
             self.assertEqual(1, len(units(unit)), unit)
         self.assertEqual(len(rules.prefixes), len(set(rules.prefixes)))
@@ -102,6 +124,12 @@ class RulesFile(unittest.TestCase):
         for prefix in rules.prefixes:
             for word in prefix.not_in:
                 self.assertIn(prefix.text, word, word)
+            if prefix.again:
+                self.assertFalse(prefix.anywhere, prefix.text)
+            else:
+                self.assertIsNone(prefix.again_followed_by, prefix.text)
+        for letter in rules.sonorants:
+            self.assertEqual("consonant", h.kind(letter), letter)
         for unit in rules.jinkim_articles:
             self.assertEqual(unit[0] + "\u0300", unit, unit)
             self.assertIn(unit[0], rules.articles, unit)

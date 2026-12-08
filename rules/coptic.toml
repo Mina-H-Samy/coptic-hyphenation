@@ -42,33 +42,60 @@ units = ["ⲙ̀", "ⲛ̀", "ⲉ̀", "ϣ̀", "ⲓ̀", "ⲁ̀"]
 # ⲡⲉ-ⲛⲓⲱⲧ. A break after a prefix may leave one unit before it (ϯ-ⲡⲁⲣ-ⲑⲉ-ⲛⲟⲥ).
 # A prefix with "followed_by" detaches only when the units after it match, one
 # slot per unit: a list of letters, or "consonant" or "vowel".
+#
+# A prefix with "again" also detaches at the start of a stem inside the word:
+# right after a syllabic unit or another prefix, as it would at the start of
+# the word (decided 2026-11-22): ⲙ̀-ⲡⲓ-ϣϫⲉ, ⲛ̀-ϩⲁⲛ-ϣϣⲏⲛ, ⲛ̀-ⲛⲏ-ⲉⲑ-ⲙⲟϣⲓ,
+# ⲙ̀-ⲡⲉⲛ-ⲓⲱⲧ, ⲟⲩ-ⲙⲉⲧ-ⲁⲧ-ⲙⲡϣⲁ. "again_followed_by" replaces "followed_by" there.
 [[prefix]]
 text = "ⲡⲓ"
 meaning = "definite article, masculine singular"
+again = true
 
 [[prefix]]
 text = "ϯ"
 meaning = "definite article, feminine singular"
+why = """
+Not "again": after ⲛ̀, ⲙ̀ or ⲉ̀ the article ϯ stays with its noun (ⲛ̀-ϯⲡⲁⲣ-ⲑⲉ-ⲛⲟⲥ,
+decided 2026-11-20), and [articles] does that."""
 
 [[prefix]]
 text = "ⲛⲓ"
 meaning = "definite article, plural"
+again = true
 
 [[prefix]]
 text = "ⲟⲩ"
 meaning = "indefinite article, singular"
+again = true
+again_followed_by = ["consonant"]
+why = """
+Inside a word only before a consonant: before a vowel ⲟⲩ also begins native
+stems (ⲟⲩⲱⲛϩ, ⲟⲩⲟⲛϩ, ⲟⲩⲁϩⲥⲁϩⲛⲓ), and ⲛⲓ-ⲟⲩ-ⲁϩ-ⲥⲁϩⲛⲓ would split one."""
 
 [[prefix]]
 text = "ϩⲁⲛ"
 meaning = "indefinite article, plural"
+again = true
 
 [[prefix]]
 text = "ⲫⲏ"
 meaning = "relative, masculine singular (he who)"
+again = true
 
 [[prefix]]
 text = "ⲛⲏ"
 meaning = "relative, plural (those who)"
+again = true
+
+[[prefix]]
+text = "ⲑⲏ"
+meaning = "relative, feminine singular (she who)"
+followed_by = [["ⲉ"]]
+again = true
+why = """
+Before the relative ⲉ- only (decided 2026-11-22): ⲑⲏ-ⲉⲧⲁⲥ-ⲙⲓⲥⲓ, ⲑⲏ-ⲉⲧ-ϣⲟⲡ, as
+ⲫⲏ and ⲛⲏ break. Before a consonant ⲑⲏ- begins other words (ⲑⲏⲛⲟⲩ "you")."""
 
 [[prefix]]
 text = "ⲉ"
@@ -82,14 +109,36 @@ consonant is nearly always the relative or ⲉⲑⲃⲉ (ⲉⲑⲛⲏⲟⲩ, ⲉ
 [[prefix]]
 text = "ⲡⲉⲛ"
 meaning = "possessive article, our (masculine)"
+again = true
 
 [[prefix]]
 text = "ⲧⲉⲛ"
 meaning = "possessive article, our (feminine)"
+again = true
 
 [[prefix]]
 text = "ⲛⲉⲛ"
 meaning = "possessive article, our (plural)"
+again = true
+
+# ⲁⲧ-, "without" (ⲁⲧϭⲛⲉ, ⲁⲧⲙⲡϣⲁ "unworthy"), before a consonant, at the start of
+# a word or a stem (decided 2026-11-22): ⲁⲧ-ϭⲛⲉ, ⲛ̀-ⲁⲧ-ⲙⲡϣⲁ, ⲡⲓ-ⲁⲧ-ⲫⲱⲛϩ,
+# ⲟⲩ-ⲙⲉⲧ-ⲁⲧ-ⲙⲡϣⲁ, ⲛ̀-ⲁⲧ-ϣⲥⲁϫⲓ (ϣ- "can" goes with its verb). Before a consonant
+# it may be written ⲁⲑ, but not before ⲣ, where ⲁⲑⲣ is ⲁ + the causative ⲑⲣⲉ-.
+# Anywhere in a word the same letters end other morphemes (ϯ-ⲛⲁ-ⲧⲫⲱⲟⲩ,
+# ϯ-ⲛⲁ-ⲑⲣⲉ-), so it is not "anywhere".
+[[prefix]]
+text = "ⲁⲧ"
+meaning = "without (privative)"
+followed_by = ["consonant"]
+again = true
+
+[[prefix]]
+text = "ⲁⲑ"
+meaning = "ⲁⲧ written before a consonant"
+followed_by = ["consonant"]
+again = true
+not_in = ["ⲁⲑⲣ"]                              # ⲁ + the causative ⲑⲣⲉ-
 
 # ⲙⲉⲧ, the prefix of abstract nouns, is a syllable of its own wherever it
 # stands, before a consonant or a vowel (decided 2026-11-22): ⲉϯ-ⲙⲉⲧ-ⲣⲱⲙⲓ,
@@ -191,6 +240,34 @@ only_after = true
 followed_by = ["consonant"]
 not_in = ["ⲁⲛⲉⲥⲧⲏ"]                           # ἀνέστη
 
+# The relative converter ⲉⲧ- before a consonant, written ⲉⲑ- before some, keeps
+# its ⲧ wherever it stands: at the start of a word, after an article (ⲡⲉⲧ-,
+# ⲛⲉⲧ-, ⲫⲏ-ⲉⲧ-, ⲛⲏ-ⲉⲧ-) or deeper inside (decided 2026-11-22): ⲉⲧ-ⲥⲙⲟⲩ,
+# ⲛⲏ-ⲉⲧ-ⲥϩⲟⲩⲟⲣⲧ, ⲡⲉⲧ-ⲥϣⲉ, ⲉⲧ-ϯⲥⲃⲱ, ⲛⲏ-ⲉⲧ-ⲫⲱ-ϣⲉⲛ. It adds a break only after
+# itself. Not inside ⲙⲉⲧ or ⲙⲉⲑ, which have their own rule, and ⲉⲑ not before
+# ⲣ: ⲉⲑⲣⲉ- is ⲉ + the causative ⲑⲣⲉ- (ⲉⲑⲣⲉϥ-ϣⲱⲡⲓ).
+[[prefix]]
+text = "ⲉⲧ"
+meaning = "relative converter (who, which)"
+anywhere = true
+only_after = true
+followed_by = ["consonant"]
+not_in = [
+    "ⲙⲉⲧ",                                    # [[prefix]] ⲙⲉⲧ
+    "ⲡⲉⲧⲣⲟⲥ", "ⲡⲉⲧⲣⲁ",                         # Πέτρος, πέτρα
+]
+
+[[prefix]]
+text = "ⲉⲑ"
+meaning = "relative converter, written so before some consonants"
+anywhere = true
+only_after = true
+followed_by = ["consonant"]
+not_in = [
+    "ⲙⲉⲑ",                                    # [[prefix]] ⲙⲉⲑ
+    "ⲉⲑⲣ",                                    # ⲉ + the causative ⲑⲣⲉ-
+]
+
 # A conjugation base with the pronoun ⲕ or ⲥ at the start of a word, before a
 # consonant: the pronoun stays with its base (decided 2026-11-22): ⲁⲕ-ⲗⲉⲥ,
 # ⲁⲥ-ⲧⲱⲛⲥ, ⲉⲧⲁⲥ-ⲕⲏⲛ. Greek words that open with the same letters are listed in
@@ -243,11 +320,100 @@ not_in = ["ⲛⲁⲥⲕⲏⲧ", "ⲛⲁⲥⲕⲩⲧ"]                # ἀσκη
 text = "ⲉⲧⲁⲕ"
 meaning = "relative past base + you (masculine)"
 followed_by = ["consonant"]
+again = true
 
 [[prefix]]
 text = "ⲉⲧⲁⲥ"
 meaning = "relative past base + she"
 followed_by = ["consonant"]
+again = true
+not_in = ["ⲉⲧⲁⲥⲙⲟⲥ"]                          # ἐτασμός
+
+# More bases with ⲕ or ⲥ, decided 2026-11-22 with the pairs ⲥⲙ, ⲥⲛ, ⲥⲭ, ⲥϩ
+# and ⲥⲗ, which would otherwise take the pronoun ⲥ into the verb
+# (ⲉⲑⲣⲉ-ⲥⲙⲓⲥⲓ): the causative ⲑⲣⲉ- wherever it stands, and at the start of a
+# word the jussive ⲙⲁⲣⲉ-, the circumstantial past ⲉ̀ⲁ-, the circumstantial
+# imperfect ⲉ̀ⲛⲁ-, the circumstantial aorist ⲉ̀ϣⲁ- and the negative past ⲙ̀ⲡⲁ-:
+# ⲉⲑⲣⲉⲥ-ⲙⲓⲥⲓ, ⲙⲁⲣⲉⲥ-ϩⲱⲧⲡ, ⲉ̀-ⲁⲥ-ⲧⲟⲩⲃⲟ, ⲉ̀-ⲛⲁⲥ-ⲧⲟⲓ, ⲉ̀-ϣⲁⲥ-ⲙⲉⲥ, ⲙ̀-ⲡⲁⲥ-ⲧⲁⲕⲟ. No
+# break falls inside them, so ⲙⲁ-ⲣⲉⲥ- loses its first break (ⲙⲁⲣⲉⲥ-ϣⲱⲡⲓ).
+[[prefix]]
+text = "ⲑⲣⲉⲕ"
+meaning = "causative + you (masculine)"
+anywhere = true
+only_after = true
+followed_by = ["consonant"]
+
+[[prefix]]
+text = "ⲑⲣⲉⲥ"
+meaning = "causative + she"
+anywhere = true
+only_after = true
+followed_by = ["consonant"]
+
+[[prefix]]
+text = "ⲙⲁⲣⲉⲕ"
+meaning = "jussive base + you (masculine)"
+followed_by = ["consonant"]
+
+[[prefix]]
+text = "ⲙⲁⲣⲉⲥ"
+meaning = "jussive base + she"
+followed_by = ["consonant"]
+
+[[prefix]]
+text = "ⲉ̀ⲁⲕ"
+meaning = "circumstantial past base + you (masculine)"
+followed_by = ["consonant"]
+
+[[prefix]]
+text = "ⲉ̀ⲁⲥ"
+meaning = "circumstantial past base + she"
+followed_by = ["consonant"]
+not_in = ["ⲉ̀ⲁⲥⲧⲏⲣ", "ⲉ̀ⲁⲥⲧⲉⲣ", "ⲉ̀ⲁⲥⲧⲣ", "ⲉ̀ⲁⲥⲕⲏⲧ", "ⲉ̀ⲁⲥⲕⲟⲥ", "ⲉ̀ⲁⲥⲡⲁⲍ", "ⲉ̀ⲁⲥⲡⲁⲥ", "ⲉ̀ⲁⲥⲕⲁⲗⲱⲛ"]  # as for ⲁⲥ
+
+[[prefix]]
+text = "ⲉⲁⲕ"
+meaning = "circumstantial past base + you (masculine), without the jinkim"
+followed_by = ["consonant"]
+
+[[prefix]]
+text = "ⲉⲁⲥ"
+meaning = "circumstantial past base + she, without the jinkim"
+followed_by = ["consonant"]
+not_in = ["ⲉⲁⲥⲧⲏⲣ", "ⲉⲁⲥⲧⲉⲣ", "ⲉⲁⲥⲧⲣ", "ⲉⲁⲥⲕⲏⲧ", "ⲉⲁⲥⲕⲟⲥ", "ⲉⲁⲥⲡⲁⲍ", "ⲉⲁⲥⲡⲁⲥ", "ⲉⲁⲥⲕⲁⲗⲱⲛ"]  # as for ⲁⲥ
+
+[[prefix]]
+text = "ⲉ̀ⲛⲁⲕ"
+meaning = "circumstantial imperfect base + you (masculine)"
+followed_by = ["consonant"]
+
+[[prefix]]
+text = "ⲉ̀ⲛⲁⲥ"
+meaning = "circumstantial imperfect base + she"
+followed_by = ["consonant"]
+not_in = ["ⲉ̀ⲛⲁⲥⲛⲁⲩϩ"]                         # ⲉ̀ + ⲛⲁ "my" + ⲥⲛⲁⲩϩ
+
+[[prefix]]
+text = "ⲉ̀ϣⲁⲕ"
+meaning = "circumstantial aorist base + you (masculine)"
+followed_by = ["consonant"]
+
+[[prefix]]
+text = "ⲉ̀ϣⲁⲥ"
+meaning = "circumstantial aorist base + she"
+followed_by = ["consonant"]
+
+[[prefix]]
+text = "ⲙ̀ⲡⲁⲕ"
+meaning = "negative past base + you (masculine)"
+followed_by = ["consonant"]
+not_in = ["ⲙ̀ⲡⲁⲕⲣⲓⲙⲁ"]                         # ⲙ̀ + ⲡⲁ "my" + κρίμα
+
+[[prefix]]
+text = "ⲙ̀ⲡⲁⲥ"
+meaning = "negative past base + she"
+followed_by = ["consonant"]
+not_in = ["ⲙ̀ⲡⲁⲥⲛⲟϥ"]                          # ⲙ̀ + ⲡⲁ "my" + ⲥⲛⲟϥ
 
 # One-letter articles. When the consonants after a word-initial syllabic unit
 # or prefix begin with one of these, they all go with the next syllable: the
@@ -309,24 +475,150 @@ why = """
 Native stems begin with these: the causative ⲑⲣⲉ-, ⲥⲃⲱ, ⲥϧⲁⲓ, ϣⲃⲱⲧ, ϣⲗⲏⲗ,
 ϣⲑⲟⲣⲧⲉⲣ, the negative ϣⲧⲉⲙ-, ϣⲫⲏⲣ, ϣϥⲁⲓ, ϣϭⲟⲣ, ϩⲃⲏⲟⲩⲓ, ϩⲑⲟ, ϩⲕⲟ, ϩⲣⲁ=,
 ϫⲫⲟ, ϭⲗⲟϫ, ϭⲣⲟ, ⲙⲑⲟ."""
-cases = ["ⲉⲧⲁϥ-ⲑⲣⲉ", "ⲛⲉⲕ-ϣⲫⲏⲣ", "ⲁϥ-ⲥϧⲁⲓ", "ⲁϥ-ϫⲫⲉ", "ⲁⲩ-ϭⲣⲟ", "ⲧⲉ-ⲧⲉⲛ-ϣⲧⲉ-ⲙⲉⲣ-ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉⲥⲑⲉ"]
+cases = ["ⲉⲧⲁϥ-ⲑⲣⲉ", "ⲛⲉⲕ-ϣⲫⲏⲣ", "ⲁϥ-ⲥϧⲁⲓ", "ⲁϥ-ϫⲫⲉ", "ⲁⲩ-ϭⲣⲟ", "ⲧⲉ-ⲧⲉⲛ-ϣⲧⲉ-ⲙⲉⲣ-ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉ-ⲥⲑⲉ"]
 
 [[onsets]]
-pairs = ["ⲡⲣ", "ⲡⲗ", "ⲡⲛ", "ⲕⲗ", "ⲭⲣ", "ⲭⲗ", "ⲇⲣ", "ⲅⲛ", "ⲥⲡ"]
+pairs = ["ⲡⲣ", "ⲡⲗ", "ⲡⲛ", "ⲕⲗ", "ⲭⲣ", "ⲭⲗ", "ⲇⲣ", "ⲅⲛ", "ⲥⲡ", "ⲧⲣ"]
 status = "decided"
 why = """
-A Greek word can begin with these (πρ, πλ, πν, κλ, χρ, χλ, δρ, γν, σπ), and
-in Coptic they stand almost only inside Greek words."""
-cases = ["ⲡⲓ-ⲡⲣⲟ-ⲫⲏ-ⲧⲏⲥ", "ⲡⲓ-ⲡⲛⲉⲩⲙⲁ", "ϯ-ⲉⲕ-ⲕⲗⲏ-ⲥⲓⲁ", "ⲡⲓ-ⲭⲣⲓ-ⲥⲧⲟⲥ", "ⲁⲛ-ⲇⲣⲉⲁⲥ"]
+A Greek word can begin with these (πρ, πλ, πν, κλ, χρ, χλ, δρ, γν, σπ, τρ), and
+in Coptic they stand almost only inside Greek words. ⲧⲣ was decided once the
+relative ⲉⲧ- had its own rule (2026-11-22)."""
+cases = ["ⲡⲓ-ⲡⲣⲟ-ⲫⲏ-ⲧⲏⲥ", "ⲡⲓ-ⲡⲛⲉⲩⲙⲁ", "ϯ-ⲉⲕ-ⲕⲗⲏ-ⲥⲓⲁ", "ⲡⲓ-ⲭⲣⲓ-ⲥⲧⲟⲥ", "ⲁⲛ-ⲇⲣⲉⲁⲥ", "ⲡⲉ-ⲧⲣⲟⲥ"]
+
+[[onsets]]
+pairs = ["ⲥⲙ", "ⲥⲛ", "ⲥⲭ", "ⲥϩ", "ⲥⲗ", "ϩⲗ"]
+status = "decided"
+why = """
+Native stems begin with these (ⲥⲙⲟⲩ, ⲥⲙⲏ, ⲥⲛⲟϥ, ⲥⲛⲁⲩ, ⲥⲛⲏⲟⲩ, ⲥϩⲓⲙⲓ, ⲥⲭⲁⲓ,
+ⲥⲗⲁϯ, ϩⲗⲓ, ϩⲗⲟⲗ), and so do Greek words (σμ, σχ: κόσμος, πάσχα). Decided
+2026-11-22 once the rules that look at the word had taken their share: the
+pronoun ⲥ "she" stays with its base through the conjugation-base prefixes."""
+cases = ["ϭⲓ-ⲥⲙⲟⲩ", "ⲡⲓ-ⲣⲁ-ⲥⲙⲟⲥ", "ⲡⲓ-ⲥⲛⲟϥ", "ⲧⲁ-ⲥϩⲓⲙⲓ", "ⲡⲓ-ⲡⲁ-ⲥⲭⲁ", "ⲁⲩ-ⲥⲗⲁϯ", "ⲉⲣ-ϩⲗⲓ"]
+
+# The pairs below depend on the word (decided 2026-11-22, by reading every
+# word of the private corpus whose breaks they change). An entry's not_in lists
+# words, or parts of words, in which its pairs are not kept together; only_in
+# lists the only ones in which they are. Each string applies to the pairs of
+# its entry that it contains.
+
+[[onsets]]
+pairs = ["ⲥⲑ", "ⲡⲧ", "ⲕⲣ", "ⲥⲫ", "ⲅⲣ", "ⲫⲑ"]
+status = "decided"
+why = """
+A Greek word can begin with these (σθ, πτ, κρ, σφ, γρ, φθ), and native stems
+begin with ⲥⲑ and ⲥⲫ (ⲥⲑⲟⲓ, ⲥⲑⲉⲣⲧⲉⲣ, ⲥⲫⲟⲧⲟⲩ, ⲥⲫⲓⲣ). They are apart in native
+words that hold them inside a stem: ⲧⲁⲥⲑⲟ "return" and ⲟⲩⲉⲥⲑⲱⲛ "broaden", a
+verb with the object ⲧⲉⲛ or ⲧⲟⲩ (ϣⲟⲡ-ⲧⲉⲛ, ⲟⲩⲟⲣⲡ-ⲧⲉⲛ, ϣⲉⲡ-ⲧⲟⲧⲟⲩ), and the
+Greek compounds of πρός and εἰς (ⲡⲣⲟⲥ-ⲫⲟⲣⲁ)."""
+not_in = [
+    "ⲧⲁⲥⲑⲟ", "ⲧⲁⲥⲑⲱ", "ⲧⲁⲥⲑⲏⲟⲩ", "ⲉ̀ⲧⲁⲥⲑⲉ", "ⲙⲁⲧⲁⲥⲑⲉ", "ⲟⲩⲉⲥⲑ", "ⲟⲩⲟⲥⲑ", "ⲟⲩⲥⲑⲉⲛ",
+    "ⲟⲡⲧⲉⲛ", "ⲟⲣⲡⲧ", "ϣⲉⲡⲧ", "ϣⲟⲡⲧ",
+    "ϫⲉⲕⲣⲱ", "ⲥⲉⲕⲣⲟⲕ", "ⲉⲕⲣⲁⲛ",
+    "ⲡⲣⲟⲥⲫ", "ⲓⲥⲫⲟⲣ",
+    "ⲧⲁⲅⲣⲟ",
+]
+cases = ["ⲉⲣ-ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉ-ⲥⲑⲉ", "ϯ-ⲙⲉⲧ-ⲁ-ⲥⲑⲉ-ⲛⲏⲥ", "ⲁϥ-ⲥⲑⲉⲣ-ⲧⲉⲣ", "ϯ-ⲛⲁ-ⲧⲁⲥ-ⲑⲟϥ", "ⲃⲁ-ⲡⲧⲓ-ⲥⲙⲁ", "ⲁⲕ-ϣⲟⲡ-ⲧⲉⲛ", "ⲡⲁⲛ-ⲧⲟ-ⲕⲣⲁ-ⲧⲱⲣ", "ⲡⲁ-ⲥⲫⲓⲣ", "ⲡⲣⲟⲥ-ⲫⲟⲣⲁ", "ⲉⲛⲓ-ⲅⲣⲁⲫⲏ", "ⲛⲉ-ⲫⲑⲁ-ⲗⲓⲙ"]
+
+[[onsets]]
+pairs = ["ⲡϣ", "ⲧϩ", "ⲫⲙ", "ⲫⲗ"]
+status = "decided"
+why = """
+The first letter is mostly the article with its noun (ϫⲉⲙ-ⲡϣⲓⲛⲓ, ϧⲁ-ⲧϩⲏ,
+ⲉⲣ-ⲫⲙⲉⲩⲓ, ⲉ-ⲫⲗⲏⲟⲩ), the causative ⲧ- (ⲁϥ-ⲧϩⲉⲙⲕⲟ), or ⲙⲡϣⲁ "worthy"
+(ⲉⲙ-ⲡϣⲁ). They are apart in compounds and stems that hold them inside:
+ϭⲣⲟⲙⲡ-ϣⲁⲗ, ϣⲁⲡ-ϣⲉⲙⲙⲟ, ⲕⲁⲡϣⲟ, ⲕⲁⲧ-ϩⲏⲧ and the other ⲧ + ϩⲏⲧ "heart", ⲧⲁⲧϩⲟ,
+a verb with the object ⲟⲩ (ⲫⲟⲧ-ϩⲟⲩ), and ⲧⲁⲫ-ⲙⲏⲓ."""
+not_in = [
+    "ϭⲣⲟⲙⲡϣ", "ϭⲣⲉⲙⲡϣ", "ϣⲁⲡϣⲉⲙ", "ϣⲉⲡϣ", "ϣⲟⲡϣ", "ⲕⲁⲡϣ",
+    "ⲧϩⲏⲧ", "ⲧⲁⲧϩ", "ⲟⲧϩⲟⲩ",
+    "ⲧⲁⲫⲙ", "ⲡⲁⲫⲙ",
+]
+cases = ["ϫⲉⲙ-ⲡϣⲓⲛⲓ", "ϥⲥⲁ-ⲡϣⲱⲓ", "ϥⲉⲙ-ⲡϣⲁ", "ⲟⲩ-ϭⲣⲟⲙⲡ-ϣⲁⲗ", "ⲁϥ-ⲧϩⲉⲙⲕⲟ", "ϧⲁ-ⲧϩⲏ", "ⲛⲓ-ⲕⲁⲧ-ϩⲏⲧ", "ⲁⲩⲉⲣ-ⲫⲙⲉⲩⲓ", "ⲟⲩ-ⲧⲁⲫ-ⲙⲏⲓ", "ⲟⲩ-ⲉ-ⲫⲗⲏⲟⲩ"]
+
+[[onsets]]
+pairs = ["ϧⲣ", "ϣϣ", "ϣϫ", "ϣⲛ"]
+status = "decided"
+why = """
+Native stems begin with these (ϧⲣⲱⲟⲩ, ϧⲣⲉ, ϧⲣⲏⲓ, ϣϣⲏⲛ, ϣϣⲱⲟⲩ, ϣϫⲏⲓ, ϣⲛⲏ),
+and ϣ- "can" goes with its verb (ⲛⲁ-ϣϫⲉⲙ-ϫⲟⲙ, ⲉⲑ-ⲛⲁ-ϣⲛⲟ-ϩⲉⲙ), as in
+ⲛ̀-ⲁⲧ-ϣⲥⲁϫⲓ. They are apart inside the stems ⲫⲁϧⲣⲓ, ⲙⲉϣϣⲱⲧ, ϫⲟϣϫⲉϣ and
+ϣⲁϣⲛⲓ."""
+not_in = ["ⲫⲁϧⲣ", "ⲙⲉϣϣ", "ϫⲟϣϫ", "ϫⲉϣϫ", "ⲟϣϫⲟⲩ", "ϣⲁϣⲛ", "ⲫⲁϣⲛ"]
+cases = ["ⲡⲟⲩ-ϧⲣⲱⲟⲩ", "ⲁⲣⲓ-ⲫⲁϧⲣⲓ", "ϭⲓ-ϣϣⲱⲟⲩ", "ⲡⲓ-ⲙⲉϣ-ϣⲱⲧ", "ⲛⲁ-ϣϫⲉⲙ-ϫⲟⲙ", "ⲡⲉϥ-ϫⲟϣ-ϫⲉϣ", "ⲛ̀-ⲛⲟⲩ-ϣⲛⲏⲟⲩ", "ⲁⲩ-ϣⲁϣⲛⲓ"]
+
+[[onsets]]
+pairs = ["ϩⲙ", "ϭⲛ", "ⲧⲥ", "ⲑⲙ", "ⲥⲣ", "ϧⲙ", "ϣⲣ"]
+status = "decided"
+why = """
+Together only at the start of these native stems: ϩⲙⲟⲧ "grace", ϭⲛⲉ-, ϭⲛⲟⲛ,
+ϭⲛⲟ, ϣϭⲛⲏⲛ, ϭⲛⲁⲩϩ, the causatives ⲧⲥⲁⲃⲟ, ⲧⲥⲓⲟ, ⲧⲥⲟ and ⲑⲙⲁⲓⲟ, ⲑⲙⲏⲓ and the
+article ⲑ in ⲑⲙⲏϯ, ⲑⲙⲁⲩ, ⲑⲙⲁϧⲧ, ⲥⲣⲱϥⲧ, ⲥⲣⲁϩ, ⲥⲣⲉⲙⲣⲱⲙ, ⲥⲣⲓⲧ, ϧⲙⲟⲙ, ⲧϧⲙⲟ
+and ϣⲣⲱⲓⲥ. Elsewhere they are apart: ⲛⲁϩ-ⲙⲉϥ, ⲥⲟϭⲛⲓ, ⲧⲁⲧ-ⲥⲓ, ⲁⲧ-ⲥⲉⲃⲓ,
+ⲥⲟⲑ-ⲙⲉϥ, ⲁⲣⲓⲑ-ⲙⲟⲥ, ⲓⲥ-ⲣⲁⲏⲗ, ϭⲁϧ-ⲙⲉϥ, ⲑⲣⲉϣ-ⲣⲱϣ."""
+only_in = [
+    "ϩⲙⲟⲧ", "ϩⲙⲱⲧ",
+    "ϭⲛⲉ", "ϭⲛⲟ", "ϭⲛⲏⲛ", "ϭⲛⲁⲩ",
+    "ⲧⲥⲁⲃ", "ⲧⲥⲓⲟ", "ⲧⲥⲓⲱ", "ⲧⲥⲉⲓⲟ", "ⲧⲥⲟ", "ⲧⲥⲉ",
+    "ⲑⲙⲁⲓ", "ⲑⲙⲏⲓ", "ⲑⲙⲏϯ", "ⲑⲙⲁⲩ", "ⲑⲙⲁϧⲧ",
+    "ⲥⲣⲱϥ", "ⲥⲣⲟϥ", "ⲥⲣⲁϩ", "ⲥⲣⲉⲙⲣ", "ⲥⲣⲓⲧ",
+    "ϧⲙⲟⲙ", "ⲧϧⲙⲟ",
+    "ϣⲣⲱⲓⲥ",
+]
+not_in = ["ⲁϭⲛⲟⲩ", "ⲁⲧⲥⲉⲃ"]
+cases = ["ϯ-ϣⲉⲡ-ϩⲙⲟⲧ", "ϣⲁϥ-ⲛⲁϩ-ⲙⲉϥ", "ⲁⲩ-ϭⲛⲉ-ϫⲱⲟⲩ", "ⲁϥ-ⲧⲥⲁⲃⲟ", "ⲁⲩ-ⲑⲙⲁⲓⲉ", "ⲁϥ-ⲥⲟⲑ-ⲙⲉⲥ", "ⲉϥ-ⲥⲣⲱϥⲧ", "ⲁϥ-ϧⲙⲟⲙ", "ⲁⲩⲉⲣ-ϣⲣⲱⲓⲥ"]
+
+[[onsets]]
+pairs = ["ⲭⲛ", "ⲃⲇ"]
+status = "decided"
+why = """
+Together only in these Greek stems: λυχνία, τέχνη, πάχνη, σπλάγχνα, ἑβδομάς,
+ῥάβδος. Elsewhere they are apart: the pronoun ⲭ "you" (ⲙ̀-ⲡⲁⲭ-ⲛⲁⲩ) and
+Semitic names (ⲁⲃ-ⲇⲓⲟⲩ)."""
+only_in = ["ⲗⲩⲭⲛ", "ⲧⲉⲭⲛ", "ⲡⲁⲭⲛⲏ", "ⲁⲅⲭⲛ", "ⲉⲃⲇⲟⲙ", "ⲣⲁⲃⲇ"]
+cases = ["ⲛ̀-ⲗⲩ-ⲭⲛⲓⲁ", "ⲛⲓ-ⲧⲉ-ⲭⲛⲓ-ⲧⲏⲥ", "ⲙ̀-ⲡⲁⲭ-ⲛⲁⲩ", "ⲛ̀-ⲉ-ⲃⲇⲟ-ⲙⲁⲥ"]
 
 [[onsets]]
 pairs = ["ⲥⲧ", "ⲥⲕ"]
 status = "pinned"
 why = """
 These depend on the word: Greek words keep them together (ⲡⲓ-ⲭⲣⲓ-ⲥⲧⲟⲥ,
-ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉⲥⲑⲉ), native ones do not (ⲁⲓ-ⲙⲉⲥ-ⲧⲉ, the pronoun in ⲁⲥ-ⲧⲱⲛⲥ).
+ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉ-ⲥⲑⲉ), native ones do not (ⲁⲓ-ⲙⲉⲥ-ⲧⲉ, the pronoun in ⲁⲥ-ⲧⲱⲛⲥ).
 Kept together until rules that look at the word decide them."""
-cases = ["ⲡⲓ-ⲭⲣⲓ-ⲥⲧⲟⲥ", "ⲧⲉ-ⲧⲉⲛ-ϣⲧⲉ-ⲙⲉⲣ-ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉⲥⲑⲉ"]
+cases = ["ⲡⲓ-ⲭⲣⲓ-ⲥⲧⲟⲥ", "ⲧⲉ-ⲧⲉⲛ-ϣⲧⲉ-ⲙⲉⲣ-ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉ-ⲥⲑⲉ"]
+
+# Pairs decided apart although three quarters of the counted cases want them
+# together, kept here so that the count is not taken again. Nothing reads them
+# for hyphenating: a pair that [[onsets]] does not list is apart.
+[[apart]]
+pairs = ["ⲡⲥ", "ⲧⲗ", "ⲧⲛ", "ⲧⲙ"]
+status = "decided"
+why = """
+They pass only on Coptic SCRIPTORIUM's preposition joined to an article and its
+noun (ϧⲉⲛ+ⲡ+ⲥⲁϫⲓ, ϧⲉⲛ+ⲧ+ⲛⲁϩϯ), which the liturgical books write as two words
+(SPEC.md P8). In the private corpus they make most of the words they change
+worse: ⲥⲟⲡ-ⲥⲉⲡ, ⲥⲗⲁⲧ-ⲗⲉⲧ, ⲁⲩⲉ-ⲣⲁⲧ-ⲛⲁϩϯ, ⲛⲁϣⲧ-ⲛⲁ-ϩⲃⲓ, ⲥⲧⲁⲧ-ⲙⲟⲥ (decided
+2026-11-22)."""
+cases = ["ⲛ̀-ⲥⲟⲡ-ⲥⲉⲡ"]
+
+[[apart]]
+pairs = ["ⲙⲙ", "ⲙⲕ", "ⲙⲡ", "ⲙⲧ", "ⲙⲗ", "ⲧⲧ", "ⲧⲡ", "ⲧⲕ", "ⲧϫ", "ⲛⲅ", "ⲡⲫ"]
+status = "decided"
+why = """
+Apart in every word of the private corpus whose breaks they would change
+(decided 2026-11-22): a ⲙ after a vowel closes its syllable, as for ⲉⲙ-ⲧⲟⲛ
+(ϭⲓⲙ-ⲕⲁϩ, ⲣⲟⲙ-ⲡⲓ, ϣⲉⲙ-ⲙⲟ, ϣ̀-ⲧⲉⲙ-ⲧⲁⲕⲟ); a verb stem keeps its consonant before
+a suffix (ⲥⲟⲧ-ⲧⲉⲛ, ϩⲟⲧ-ⲡⲟⲩ); ⲁⲧ- keeps its ⲧ (ⲁⲧ-ⲕⲓⲙ, ⲁⲧ-ϫⲟⲙ); and Greek
+divides ⲛⲅ and ⲡⲫ (ⲥⲩⲛ-ⲅⲉ-ⲛⲏⲥ, ⲥⲁⲡ-ⲫⲓ-ⲣⲟⲥ)."""
+cases = ["ϭⲓⲙ-ⲕⲁϩ", "ϣⲁ-ⲧⲉϥ-ⲥⲟⲧ-ⲧⲉⲛ", "ϩⲟⲧ-ⲡⲟⲩ", "ⲛ̀-ⲁⲧ-ⲕⲓⲙ", "ⲛⲁ-ⲥⲩⲛ-ⲅⲉ-ⲛⲏⲥ"]
+
+# A ⲙ or ⲛ without a jinkim between two consonants is syllabic, as if it had
+# its jinkim (decided 2026-11-22). In a run of three or more consonants whose
+# last two are not a listed pair, the next syllable takes the last two when the
+# first of them is one of these letters: ⲁϥ-ⲙⲧⲟⲛ, ⲉⲣ-ⲙⲕⲁϩ, ϣⲉⲡ-ⲙⲕⲁϩ, ⲁϥ-ⲛⲕⲟⲧ,
+# ⲣⲉⲙ-ⲛϫⲱⲓⲗⲓ. After a vowel nothing changes: ⲉⲙ-ⲧⲟⲛ, ⲁⲛ-ⲕⲟⲧ.
+[sonorants]
+letters = ["ⲙ", "ⲛ"]
 
 # No piece between two breaks may be left without a vowel: a vowel, a
 # syllabic unit, or a letter that carries one, ϯ or an article with a jinkim

@@ -35,7 +35,7 @@
 ⲁⲗ-ⲗⲏ-ⲗⲟⲩⲓⲁ
 ⲡⲉⲛ-ⲥⲱ-ⲧⲏⲣ
 ⲡⲓ-ⲡⲛⲉⲩⲙⲁ
-ⲧⲉ-ⲧⲉⲛ-ϣⲧⲉ-ⲙⲉⲣ-ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉⲥⲑⲉ
+ⲧⲉ-ⲧⲉⲛ-ϣⲧⲉ-ⲙⲉⲣ-ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉ-ⲥⲑⲉ
 
 # A single consonant between vowels starts the next syllable.
 ⲓⲏ-ⲥⲟⲩⲥ
@@ -61,7 +61,7 @@
 ⲙ̀-ⲡⲥⲧⲁⲩ-ⲣⲟⲥ
 ⲛ̀-ϯ-ⲙⲉⲑ-ⲙⲏⲓ
 ⲛ̀-ϯⲡⲁⲣ-ⲑⲉ-ⲛⲟⲥ
-ⲉ̀-ϯⲡⲉⲧⲣⲁ
+ⲉ̀-ϯⲡⲉ-ⲧⲣⲁ
 # A one-letter subject pronoun goes with what precedes it.
 ⲁϥ-ⲧⲱⲛϥ
 ⲁϥ-ⲣⲉⲕ
@@ -141,7 +141,7 @@
 ⲁⲥ-ⲧⲏⲓϥ
 ⲉⲧⲁⲥ-ⲕⲏⲛ
 ⲁⲥⲧⲏⲣ
-ⲁⲥⲡⲁ-ⲍⲉⲥⲑⲉ
+ⲁⲥⲡⲁ-ⲍⲉ-ⲥⲑⲉ
 # Consonant pairs decided together: an article with its noun, ϯ with what
 # follows, the start of a native stem, a Greek onset.
 ⲉⲣⲉ-ⲡϭⲟⲓⲥ
@@ -158,3 +158,112 @@
 ϯ-ⲉⲕ-ⲕⲗⲏ-ⲥⲓⲁ
 ⲁⲛ-ⲇⲣⲉⲁⲥ
 ⲡⲁ-ⲣⲁ-ⲕⲗⲏ-ⲥⲓⲥ
+
+# Rules that look at the word, decided 2026-11-22.
+# The relative ⲉⲧ- or ⲉⲑ- keeps its ⲧ before a consonant, wherever it stands;
+# ⲉⲑⲣⲉ- is the causative and is not touched.
+ⲉⲧ-ⲥⲙⲟⲩ
+ⲛⲏ-ⲉⲧ-ⲥϩⲟⲩⲟⲣⲧ
+ⲡⲉⲧ-ⲥϣⲉ
+ⲉⲧ-ϯⲥⲃⲱ
+ⲛⲏ-ⲉⲧ-ⲫⲱ-ϣⲉⲛ
+ⲉⲑⲣⲉϥ-ϣⲱⲡⲓ
+ⲡⲉ-ⲧⲣⲟⲥ
+# ⲁⲧ- "without" detaches at the start of a word or a stem.
+ⲁⲧ-ϭⲛⲉ
+ⲛ̀-ⲁⲧ-ⲙⲡϣⲁ
+ⲡⲓ-ⲁⲧ-ⲫⲱⲛϩ
+ⲟⲩ-ⲙⲉⲧ-ⲁⲧ-ⲙⲡϣⲁ
+ⲛ̀-ⲁⲧ-ϣⲥⲁϫⲓ
+ϯ-ⲛⲁ-ⲑⲣⲉ-ϥⲁ-ϣⲁⲓ
+ϯ-ⲛⲁ-ⲧⲫⲱⲟⲩ
+# After a syllabic unit or another prefix the articles detach again; ⲟⲩ only
+# before a consonant there.
+ⲙ̀-ⲡⲓ-ϣϫⲉ
+ⲛ̀-ϩⲁⲛ-ϣϣⲏⲛ
+ⲛ̀-ⲛⲏ-ⲉⲑ-ⲙⲟϣⲓ
+ⲙ̀-ⲡⲉⲛ-ⲓⲱⲧ
+ⲉ̀-ⲡⲓ-ϩⲙⲟⲧ
+ⲛ̀-ⲟⲩ-ⲛⲕⲟⲧ
+ⲛⲓ-ⲟⲩⲁϩ-ⲥⲁϩⲛⲓ
+# A ⲙ or ⲛ without a jinkim between two consonants is syllabic; after a vowel
+# it is not.
+ⲁϥ-ⲙⲧⲟⲛ
+ⲁⲓⲉⲣ-ⲙⲕⲁϩ
+ⲁϥ-ϣⲉⲡ-ⲙⲕⲁϩ
+ⲣⲉⲙ-ⲛϫⲱⲓⲗⲓ
+ⲛ̀-ⲟⲩ-ⲣⲉϥ-ⲙⲗⲁϧ
+ⲁϥⲉⲙ-ⲧⲟⲛ
+ⲁⲛ-ⲕⲟⲧ
+# A Greek onset.
+ⲡⲁ-ⲧⲣⲓⲁⲣ-ⲭⲏⲥ
+# Onset pairs decided 2026-11-22: ⲥⲙ ⲥⲛ ⲥⲭ ⲥϩ ⲥⲗ ϩⲗ go together.
+ϭⲓ-ⲥⲙⲟⲩ
+ⲡⲓ-ⲣⲁ-ⲥⲙⲟⲥ
+ⲡⲓ-ⲕⲟ-ⲥⲙⲟⲥ
+ⲡⲓ-ⲥⲛⲟϥ
+ⲧⲁ-ⲥϩⲓⲙⲓ
+ⲡⲓ-ⲡⲁ-ⲥⲭⲁ
+ⲁⲩ-ⲥⲗⲁϯ
+ⲉⲣ-ϩⲗⲓ
+# The pronoun ⲥ stays with its base: the causative ⲑⲣⲉ- anywhere, and at the
+# start of a word ⲙⲁⲣⲉ-, ⲉ̀ⲁ-, ⲉ̀ⲛⲁ-, ⲉ̀ϣⲁ-, ⲙ̀ⲡⲁ- and ⲉⲧⲁ- after ⲑⲏ.
+ⲉⲑⲣⲉⲥ-ⲙⲓⲥⲓ
+ⲙⲁⲣⲉⲥ-ϩⲱⲧⲡ
+ⲙⲁⲣⲉⲥ-ϣⲱⲡⲓ
+ⲉ̀-ⲁⲥ-ⲧⲟⲩⲃⲟ
+ⲉ̀-ⲛⲁⲥ-ⲧⲟⲓ
+ⲉ̀-ϣⲁⲥ-ⲙⲉⲥ
+ⲙ̀-ⲡⲁⲥ-ⲧⲁⲕⲟ
+ⲑⲏ-ⲉⲧⲁⲥ-ⲙⲓⲥⲓ
+ⲑⲏ-ⲉⲧ-ϣⲟⲡ
+ⲑⲏ-ⲛⲟⲩ
+ⲙ̀-ⲡⲁ-ⲥⲛⲟϥ
+ⲉ̀-ⲛⲁ-ⲥⲛⲁⲩϩ
+ⲛ̀-ⲉ-ⲧⲁ-ⲥⲙⲟⲥ
+# Decided apart: ⲡⲥ ⲧⲗ ⲧⲛ ⲧⲙ.
+ⲛ̀-ⲥⲟⲡ-ⲥⲉⲡ
+ⲥⲗⲁⲧ-ⲗⲉⲧ
+# Pairs that depend on the word, decided 2026-11-22. Together but in a few
+# named native words.
+ⲉⲣ-ⲥⲕⲁⲛ-ⲇⲁ-ⲗⲓ-ⲍⲉ-ⲥⲑⲉ
+ϯ-ⲙⲉⲧ-ⲁ-ⲥⲑⲉ-ⲛⲏⲥ
+ⲁϥ-ⲥⲑⲉⲣ-ⲧⲉⲣ
+ϯ-ⲛⲁ-ⲧⲁⲥ-ⲑⲟϥ
+ⲁϥⲟⲩⲉⲥ-ⲑⲱⲛ
+ⲃⲁ-ⲡⲧⲓ-ⲥⲙⲁ
+ⲁⲕ-ϣⲟⲡ-ⲧⲉⲛ
+ⲭⲟⲡ-ⲧⲉⲛ
+ⲁⲩ-ϫⲉⲕ-ⲣⲱϥ
+ⲡⲣⲟⲥ-ⲫⲟⲣⲁ
+ϥⲥⲁ-ⲡϣⲱⲓ
+ϥⲉⲙ-ⲡϣⲁ
+ⲟⲩ-ϭⲣⲟⲙⲡ-ϣⲁⲗ
+ϧⲁ-ⲧϩⲏ
+ⲛⲓ-ⲕⲁⲧ-ϩⲏⲧ
+ⲟⲩ-ⲧⲁⲫ-ⲙⲏⲓ
+ⲟⲩ-ⲉ-ⲫⲗⲏⲟⲩ
+ⲁⲣⲓ-ⲫⲁϧⲣⲓ
+ⲡⲓ-ⲙⲉϣ-ϣⲱⲧ
+ⲛⲁ-ϣϫⲉⲙ-ϫⲟⲙ
+ⲡⲉϥ-ϫⲟϣ-ϫⲉϣ
+ⲁⲩ-ϣⲁϣⲛⲓ
+# Together only at the start of named stems.
+ϯ-ϣⲉⲡ-ϩⲙⲟⲧ
+ϣⲁϥ-ⲛⲁϩ-ⲙⲉϥ
+ⲁⲩ-ϭⲛⲉ-ϫⲱⲟⲩ
+ϣⲁⲩ-ⲥⲟϭⲛⲓ
+ⲁϥ-ⲧⲥⲁⲃⲟ
+ϩⲁⲛ-ⲧⲁⲧⲥⲓ
+ⲛ̀-ⲟⲩⲁⲧ-ⲥⲉⲃⲓ
+ⲛ̀-ϣⲁⲛ-ⲑⲙⲁϧⲧ
+ⲁϥ-ⲥⲟⲑ-ⲙⲉⲥ
+ⲉⲡⲓⲥ-ⲣⲁⲏⲗ
+ⲉ̀-ϭⲁϧ-ⲙⲉϥ
+ⲉϥ-ⲑⲣⲉϣ-ⲣⲱϣ
+ⲙ̀-ⲡⲁⲭ-ⲛⲁⲩ
+ⲁⲃ-ⲇⲉⲏⲗ
+# Apart.
+ϭⲓⲙ-ⲕⲁϩ
+ϣⲁ-ⲧⲉϥ-ⲥⲟⲧ-ⲧⲉⲛ
+ⲛⲁ-ⲥⲩⲛ-ⲅⲉ-ⲛⲏⲥ

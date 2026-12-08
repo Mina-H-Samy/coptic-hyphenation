@@ -42,6 +42,19 @@ class Hyphenator:
             for p in self.rules.prefixes
             if p.anywhere
         ]
+        self._contexts = {
+            pair: (None if only is None else [units(e) for e in only], [units(e) for e in ex])
+            for pair, (only, ex) in self.rules.onset_contexts.items()
+        }
+        self._again = sorted(
+            (
+                (units(p.text), p.followed_by if p.again_followed_by is None else p.again_followed_by, [units(e) for e in p.not_in])
+                for p in self.rules.prefixes
+                if p.again and not p.anywhere
+            ),
+            key=lambda entry: len(entry[0]),
+            reverse=True,
+        )
 
     def kind(self, unit: str) -> str:
         lower = unit.lower()
@@ -74,6 +87,26 @@ class Hyphenator:
             elif unit not in slot:
                 return False
         return True
+
+    @staticmethod
+    def _inside(lower: list[str], at: int, strings) -> bool:
+        n = len(lower)
+        for e in strings:
+            for j in range(max(0, at + 2 - len(e)), min(at, n - len(e)) + 1):
+                if lower[j : j + len(e)] == e:
+                    return True
+        return False
+
+    def _onset(self, lower: list[str], at: int) -> bool:
+        pair = lower[at] + lower[at + 1]
+        if pair not in self.rules.onsets:
+            return False
+        if pair not in self._contexts:
+            return True
+        only, exceptions = self._contexts[pair]
+        if only is not None and not self._inside(lower, at, only):
+            return False
+        return not self._inside(lower, at, exceptions)
 
     def unit_breaks(self, us: list[str]) -> set[int]:
         r = self.rules
@@ -115,6 +148,22 @@ class Hyphenator:
                     standalone |= {i + size} if only_after else {i, i + size}
                     hosts.add(i + size)
                     inside_prefix |= set(range(i + 1, i + size))
+        todo = sorted(hosts)
+        while todo:
+            at = todo.pop(0)
+            for prefix, followed_by, exceptions in self._again:
+                size = len(prefix)
+                if at in self._covered(lower, exceptions, size):
+                    continue
+                if n > at + size and lower[at : at + size] == prefix and self._matches(lower, kinds, at + size, followed_by):
+                    standalone.add(at + size)
+                    inside_prefix |= set(range(at + 1, at + size))
+                    if at == prefix_length:
+                        prefix_length = at + size
+                    if at + size not in hosts:
+                        hosts.add(at + size)
+                        todo.append(at + size)
+                    break
         held: set[int] = set()
         for h in hosts:
             if h + 1 < n and kinds[h] == kinds[h + 1] == "consonant" and lower[h] in r.articles:
@@ -135,7 +184,9 @@ class Hyphenator:
             if i > 0 and end < n:
                 if end - i == 1:
                     onset_rule.add(i)
-                elif lower[end - 2] + lower[end - 1] in r.onsets:
+                elif self._onset(lower, end - 2):
+                    onset_rule.add(end - 2)
+                elif end - i >= 3 and lower[end - 2] in r.sonorants:
                     onset_rule.add(end - 2)
                 else:
                     onset_rule.add(end - 1)
