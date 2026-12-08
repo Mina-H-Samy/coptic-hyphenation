@@ -382,6 +382,21 @@ meaning = "circumstantial past base + she, without the jinkim"
 followed_by = ["consonant"]
 not_in = ["ⲉⲁⲥⲧⲏⲣ", "ⲉⲁⲥⲧⲉⲣ", "ⲉⲁⲥⲧⲣ", "ⲉⲁⲥⲕⲏⲧ", "ⲉⲁⲥⲕⲟⲥ", "ⲉⲁⲥⲡⲁⲍ", "ⲉⲁⲥⲡⲁⲥ", "ⲉⲁⲥⲕⲁⲗⲱⲛ"]  # as for ⲁⲥ
 
+# The negative imperative ⲙ̀ⲡⲉⲣ- (also written ⲙⲡⲉⲣ) at the start of a word,
+# before a vowel: its ⲣ stays with it, as in the pinned ⲙ̀-ⲡⲉⲣ-ⲓ̀ⲛⲓ: ⲙ̀-ⲡⲉⲣ-ⲉⲣ-ϩⲟϯ,
+# ⲙ̀-ⲡⲉⲣ-ⲟⲩⲱⲙ, where the syllables gave ⲙ̀-ⲡⲉ-ⲣⲉⲣ-ϩⲟϯ.
+[[prefix]]
+text = "ⲙ̀ⲡⲉⲣ"
+meaning = "negative imperative, before a vowel"
+followed_by = ["vowel"]
+not_in = ["ⲙ̀ⲡⲉⲣⲓⲉⲣⲅ"]                       # ⲙ̀ + περίεργος
+
+[[prefix]]
+text = "ⲙⲡⲉⲣ"
+meaning = "negative imperative without the jinkim, before a vowel"
+followed_by = ["vowel"]
+not_in = ["ⲙⲡⲉⲣⲓⲉⲣⲅ"]                        # ⲙ + περίεργος
+
 [[prefix]]
 text = "ⲉ̀ⲛⲁⲕ"
 meaning = "circumstantial imperfect base + you (masculine)"

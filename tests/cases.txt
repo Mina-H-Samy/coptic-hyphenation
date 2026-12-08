@@ -97,6 +97,12 @@
 # The jinkim makes ⲓ̀ and ⲁ̀ syllables by themselves too.
 ⲁϥ-ⲓ̀ⲛⲓ
 ⲙ̀-ⲡⲉⲣ-ⲓ̀ⲛⲓ
+# Proposed: the negative imperative ⲙ̀ⲡⲉⲣ- keeps its ⲣ before a vowel.
+ⲙ̀-ⲡⲉⲣ-ⲉⲣ-ϩⲟϯ
+ⲙ̀-ⲡⲉⲣ-ⲉⲛ-ⲧⲉⲛ
+ⲙⲡⲉⲣ-ⲉⲣ-ϩⲟϯ
+ⲙ̀-ⲡⲉⲣ-ⲟⲩⲱⲙ
+ⲙ̀-ⲡⲉ-ⲣⲓⲉⲣ-ⲅⲟⲥ
 ⲛ̀-ⲛⲉϥ-ⲓ̀ⲃⲓ
 ⲁ̀-ⲛⲟⲕ
 ⲁ̀-ⲙⲟⲩ

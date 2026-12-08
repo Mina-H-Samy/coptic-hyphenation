@@ -71,7 +71,8 @@ causative ⲑⲣⲉ-), and a conjugation base with the pronoun ⲕ or ⲥ before
 consonant, which keeps the pronoun with its base: ⲁⲕ, ⲁⲥ, ⲉⲕ, ⲉⲥ, ϣⲁⲕ, ϣⲁⲥ,
 ⲛⲁⲕ, ⲛⲁⲥ, ⲉⲧⲁⲕ, ⲉⲧⲁⲥ, the jussive ⲙⲁⲣⲉⲕ, ⲙⲁⲣⲉⲥ, the circumstantial ⲉ̀ⲁⲕ, ⲉ̀ⲁⲥ
 (also written ⲉⲁⲕ, ⲉⲁⲥ), ⲉ̀ⲛⲁⲕ, ⲉ̀ⲛⲁⲥ, ⲉ̀ϣⲁⲕ, ⲉ̀ϣⲁⲥ, and the negative ⲙ̀ⲡⲁⲕ,
-ⲙ̀ⲡⲁⲥ. Only the longest that matches
+ⲙ̀ⲡⲁⲥ, and the negative imperative ⲙ̀ⲡⲉⲣ (or ⲙⲡⲉⲣ) before a vowel
+(ⲙ̀-ⲡⲉⲣ-ⲉⲣ-ϩⲟϯ). Only the longest that matches
 counts. The preposition ⲉ written without its jinkim is a prefix only before ⲡ
 or ⲫ and a consonant, where it can only be ⲉ + article: before ⲧ or ⲑ an
 unmarked ⲉⲧ- or ⲉⲑ- is nearly always the relative or ⲉⲑⲃⲉ.
