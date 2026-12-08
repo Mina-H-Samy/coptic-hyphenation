@@ -343,6 +343,22 @@ anywhere = true
 only_after = true
 followed_by = ["consonant"]
 
+# The causative and the jussive with the pronoun ⲛ "we", before a vowel: the
+# pronoun stays with its base, as ⲕ and ⲥ do before a consonant: ⲉⲑⲣⲉⲛ-ⲁⲓ-ⲧⲟⲩ,
+# ⲙⲁ-ⲣⲉⲛ-ⲟⲩⲱϣⲧ, where the syllables gave ⲉⲑⲣⲉ-ⲛⲁⲓ-ⲧⲟⲩ, ⲙⲁ-ⲣⲉ-ⲛⲟⲩⲱϣⲧ. Only these
+# two bases: elsewhere ⲣⲉⲛ before a vowel is ⲛⲁⲣⲉ + ⲛⲓ-, or ϣⲫⲏⲣ + ⲛ̀-.
+[[prefix]]
+text = "ⲑⲣⲉⲛ"
+meaning = "causative + we, before a vowel"
+anywhere = true
+only_after = true
+followed_by = ["vowel"]
+
+[[prefix]]
+text = "ⲙⲁⲣⲉⲛ"
+meaning = "jussive base + we, before a vowel"
+followed_by = ["vowel"]
+
 [[prefix]]
 text = "ⲑⲣⲉⲥ"
 meaning = "causative + she"
