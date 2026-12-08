@@ -80,6 +80,12 @@ unmarked ⲉⲧ- or ⲉⲑ- is nearly always the relative or ⲉⲑⲃⲉ.
 > ⲉ-ⲫⲙⲁ, ⲁⲧ-ϭⲛⲉ, ⲁⲕ-ⲗⲉⲥ, ⲁⲥ-ⲧⲱⲛⲥ, ⲉⲧⲁⲥ-ⲕⲏⲛ, ⲙⲁⲣⲉⲥ-ϩⲱⲧⲡ, ⲉ̀-ⲁⲥ-ⲧⲟⲩⲃⲟ,
 > ⲙ̀-ⲡⲁⲥ-ⲧⲁⲕⲟ; but ⲉⲑ-ⲛⲏⲟⲩ, ⲑⲏ-ⲛⲟⲩ
 
+The causative and the jussive with the pronoun ⲛ "we", ⲑⲣⲉⲛ (wherever it stands)
+and ⲙⲁⲣⲉⲛ (at the start of a word), keep the pronoun before a vowel, as ⲕ and ⲥ
+do before a consonant.
+
+> ⲙⲁⲣⲉⲛ-ⲟⲩⲱϣⲧ, ⲉⲑⲣⲉⲛ-ⲁⲓ-ⲧⲟⲩ
+
 *At the start of a stem*: the articles and possessives above (not ϯ), and ⲑⲏ,
 ⲁⲧ-, ⲉⲧⲁⲕ and ⲉⲧⲁⲥ, also detach right after a syllabic unit or another prefix,
 as they would at the start of a word; ⲟⲩ only before a consonant there, because before a vowel it

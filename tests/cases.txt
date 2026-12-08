@@ -211,6 +211,11 @@
 ⲉⲑⲣⲉⲥ-ⲙⲓⲥⲓ
 ⲙⲁⲣⲉⲥ-ϩⲱⲧⲡ
 ⲙⲁⲣⲉⲥ-ϣⲱⲡⲓ
+# Proposed: the causative and the jussive keep the pronoun ⲛ "we" before a
+# vowel.
+ⲙⲁⲣⲉⲛ-ⲟⲩⲱϣⲧ
+ⲙⲁⲣⲉⲛ-ⲉⲣ-ϩⲟϯ
+ⲉⲑⲣⲉⲛ-ⲁⲓ-ⲧⲟⲩ
 ⲉ̀-ⲁⲥ-ⲧⲟⲩⲃⲟ
 ⲉ̀-ⲛⲁⲥ-ⲧⲟⲓ
 ⲉ̀-ϣⲁⲥ-ⲙⲉⲥ
