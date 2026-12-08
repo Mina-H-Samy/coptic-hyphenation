@@ -27,6 +27,7 @@ class Rules:
     prefixes: tuple[Prefix, ...]
     articles: frozenset[str]
     jinkim_articles: frozenset[str]
+    jinkim_onsets: frozenset[str]
     onsets: frozenset[str]
     onset_contexts: dict[str, tuple[tuple[str, ...] | None, tuple[str, ...]]]
     apart: frozenset[str]
@@ -74,6 +75,7 @@ def load(path: Path = DEFAULT_RULES) -> Rules:
         ),
         articles=frozenset(data.get("articles", {}).get("letters", ())),
         jinkim_articles=frozenset(data.get("articles", {}).get("with_jinkim", ())),
+        jinkim_onsets=frozenset(data.get("jinkim_onsets", {}).get("units", ())),
         onsets=frozenset(pair for entry in data.get("onsets", []) for pair in entry["pairs"]),
         onset_contexts=_contexts(data.get("onsets", [])),
         apart=frozenset(pair for entry in data.get("apart", []) for pair in entry["pairs"]),

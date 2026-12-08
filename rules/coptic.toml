@@ -428,6 +428,17 @@ not_in = ["ⲙ̀ⲡⲁⲥⲛⲟϥ"]                          # ⲙ̀ + ⲡⲁ "m
 letters = ["ⲡ", "ⲫ", "ⲧ", "ⲑ", "ϯ"]
 with_jinkim = ["ⲡ̀", "ⲫ̀", "ⲧ̀", "ⲑ̀"]
 
+# Any other consonant written with a jinkim begins a syllable: the jinkim
+# stands for the vowel before it (ⲥ̀ⲙⲟⲩ "es-mou"), so the consonant opens the
+# stem and goes with it, as an article with a jinkim does: a break may fall
+# before it, never after it, and it carries a vowel (R6). ⲛⲁ-ⲥ̀ⲛⲏⲟⲩ, ⲁϥ-ⲥ̀ⲙⲟⲩ,
+# ⲁ̀-ⲣⲓ-ϩ̀ⲙⲟⲧ, ϯ-ⲉⲕ-ⲕ̀ⲗⲏ-ⲥⲓⲁ, ⲁⲓ-ϫ̀ⲫⲟⲕ, where the rules gave ⲛⲁⲥ̀-ⲛⲏⲟⲩ,
+# ⲁ̀-ⲣⲓϩ̀-ⲙⲟⲧ, ϯ-ⲉⲕⲕ̀-ⲗⲏ-ⲥⲓⲁ. ⲙ̀, ⲛ̀ and ϣ̀ are syllabic units instead, and
+# ⲡ̀ ⲫ̀ ⲧ̀ ⲑ̀ are the articles above (proposed; revisits D2). The jinkim must be
+# U+0300: text that writes it as U+0307 or U+0953 is folded first.
+[jinkim_onsets]
+units = ["ⲃ̀", "ⲅ̀", "ⲇ̀", "ⲍ̀", "ⲕ̀", "ⲗ̀", "ⲝ̀", "ⲣ̀", "ⲥ̀", "ⲭ̀", "ⲯ̀", "ϥ̀", "ϧ̀", "ϩ̀", "ϫ̀", "ϭ̀", "ϯ̀"]
+
 # A consonant that is a morpheme by itself: how it is divided (D1). The names
 # are Coptic SCRIPTORIUM's parts of speech. Articles are carried out by [articles]; a
 # subject pronoun needs nothing, because a pair the onset list does not hold

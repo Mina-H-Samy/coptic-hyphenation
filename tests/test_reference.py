@@ -130,6 +130,10 @@ class RulesFile(unittest.TestCase):
                 self.assertIsNone(prefix.again_followed_by, prefix.text)
         for letter in rules.sonorants:
             self.assertEqual("consonant", h.kind(letter), letter)
+        for unit in rules.jinkim_onsets:
+            self.assertEqual(unit[0] + "\u0300", unit, unit)
+            self.assertEqual("consonant", h.kind(unit), unit)
+            self.assertNotIn(unit, rules.jinkim_articles, unit)
         for unit in rules.jinkim_articles:
             self.assertEqual(unit[0] + "\u0300", unit, unit)
             self.assertIn(unit[0], rules.articles, unit)

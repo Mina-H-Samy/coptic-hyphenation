@@ -119,9 +119,13 @@ class Hyphenator:
             if kind == "syllable":
                 standalone |= {i, i + 1}
         after_article: set[int] = set()
+        jinkim_onset: set[int] = set()
         for i, unit in enumerate(lower):
             if unit in r.jinkim_articles:
                 standalone.add(i)
+                after_article.add(i + 1)
+            elif unit in r.jinkim_onsets:
+                jinkim_onset.add(i)
                 after_article.add(i + 1)
 
         prefix_length = 0
@@ -193,6 +197,7 @@ class Hyphenator:
             i = end
 
         breaks = {b for b in standalone if b >= r.min_before_syllable}
+        breaks |= {b for b in jinkim_onset if b >= r.min_before_syllable and b not in held}
         breaks |= {
             b
             for b in onset_rule
@@ -204,7 +209,7 @@ class Hyphenator:
         return breaks
 
     def _has_vowel(self, lower: list[str], kinds: list[str]) -> bool:
-        carriers = self.rules.carry_a_vowel | self.rules.jinkim_articles
+        carriers = self.rules.carry_a_vowel | self.rules.jinkim_articles | self.rules.jinkim_onsets
         return any(k != "consonant" or u in carriers for u, k in zip(lower, kinds))
 
     def _join_lone_consonants(self, lower, kinds, hosts, breaks: set[int]) -> set[int]:
