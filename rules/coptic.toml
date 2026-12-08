@@ -403,6 +403,19 @@ text = "ⲉ̀ϣⲁⲥ"
 meaning = "circumstantial aorist base + she"
 followed_by = ["consonant"]
 
+# A base ending in ⲁ with the pronoun ⲩ "they", before a vowel, wherever it
+# stands (ⲁ-, ⲉⲧⲁ-, ⲛⲁ-, ϣⲁ-, ⲉ̀ⲁ-, ⲙ̀ⲡⲁ-): ⲩ goes with its base, adding a break
+# only after it, where the vowels stayed together: ⲁⲩ-ⲉⲣ-ϩⲏⲧⲥ, ⲉⲧⲁⲩ-ⲉⲛ-ⲕⲟⲧ,
+# ⲛⲁⲩ-ⲉⲣ-ϩⲟϯ, ϣⲁⲩ-ⲓⲣⲓ, not ⲁⲩⲉⲣ-ϩⲏⲧⲥ, ⲉⲧⲁⲩⲉⲛ-ⲕⲟⲧ. ⲙⲁⲩⲁⲧ= "alone" and the name
+# ⲇⲁⲩⲓⲇ hold the same letters.
+[[prefix]]
+text = "ⲁⲩ"
+meaning = "a base in ⲁ- with the pronoun ⲩ (they), before a vowel"
+anywhere = true
+only_after = true
+followed_by = ["vowel"]
+not_in = ["ⲙⲁⲩⲁⲧ", "ⲇⲁⲩⲓⲇ"]                     # ⲙ̀ⲙⲁⲩⲁⲧϥ "he alone", David
+
 [[prefix]]
 text = "ⲙ̀ⲡⲁⲕ"
 meaning = "negative past base + you (masculine)"
@@ -534,7 +547,7 @@ not_in = [
     "ⲧϩⲏⲧ", "ⲧⲁⲧϩ", "ⲟⲧϩⲟⲩ",
     "ⲧⲁⲫⲙ", "ⲡⲁⲫⲙ",
 ]
-cases = ["ϫⲉⲙ-ⲡϣⲓⲛⲓ", "ϥⲥⲁ-ⲡϣⲱⲓ", "ϥⲉⲙ-ⲡϣⲁ", "ⲟⲩ-ϭⲣⲟⲙⲡ-ϣⲁⲗ", "ⲁϥ-ⲧϩⲉⲙⲕⲟ", "ϧⲁ-ⲧϩⲏ", "ⲛⲓ-ⲕⲁⲧ-ϩⲏⲧ", "ⲁⲩⲉⲣ-ⲫⲙⲉⲩⲓ", "ⲟⲩ-ⲧⲁⲫ-ⲙⲏⲓ", "ⲟⲩ-ⲉ-ⲫⲗⲏⲟⲩ"]
+cases = ["ϫⲉⲙ-ⲡϣⲓⲛⲓ", "ϥⲥⲁ-ⲡϣⲱⲓ", "ϥⲉⲙ-ⲡϣⲁ", "ⲟⲩ-ϭⲣⲟⲙⲡ-ϣⲁⲗ", "ⲁϥ-ⲧϩⲉⲙⲕⲟ", "ϧⲁ-ⲧϩⲏ", "ⲛⲓ-ⲕⲁⲧ-ϩⲏⲧ", "ⲁⲩ-ⲉⲣ-ⲫⲙⲉⲩⲓ", "ⲟⲩ-ⲧⲁⲫ-ⲙⲏⲓ", "ⲟⲩ-ⲉ-ⲫⲗⲏⲟⲩ"]
 
 [[onsets]]
 pairs = ["ϧⲣ", "ϣϣ", "ϣϫ", "ϣⲛ"]
@@ -566,7 +579,7 @@ only_in = [
     "ϣⲣⲱⲓⲥ",
 ]
 not_in = ["ⲁϭⲛⲟⲩ", "ⲁⲧⲥⲉⲃ"]
-cases = ["ϯ-ϣⲉⲡ-ϩⲙⲟⲧ", "ϣⲁϥ-ⲛⲁϩ-ⲙⲉϥ", "ⲁⲩ-ϭⲛⲉ-ϫⲱⲟⲩ", "ⲁϥ-ⲧⲥⲁⲃⲟ", "ⲁⲩ-ⲑⲙⲁⲓⲉ", "ⲁϥ-ⲥⲟⲑ-ⲙⲉⲥ", "ⲉϥ-ⲥⲣⲱϥⲧ", "ⲁϥ-ϧⲙⲟⲙ", "ⲁⲩⲉⲣ-ϣⲣⲱⲓⲥ"]
+cases = ["ϯ-ϣⲉⲡ-ϩⲙⲟⲧ", "ϣⲁϥ-ⲛⲁϩ-ⲙⲉϥ", "ⲁⲩ-ϭⲛⲉ-ϫⲱⲟⲩ", "ⲁϥ-ⲧⲥⲁⲃⲟ", "ⲁⲩ-ⲑⲙⲁⲓⲉ", "ⲁϥ-ⲥⲟⲑ-ⲙⲉⲥ", "ⲉϥ-ⲥⲣⲱϥⲧ", "ⲁϥ-ϧⲙⲟⲙ", "ⲁⲩ-ⲉⲣ-ϣⲣⲱⲓⲥ"]
 
 [[onsets]]
 pairs = ["ⲭⲛ", "ⲃⲇ"]
