@@ -42,8 +42,9 @@ Orthodox Church. Other dialects are an open decision (D6).
 - A **vowel** is a unit whose letter is ⲁ, ⲉ, ⲏ, ⲓ, ⲟ, ⲩ or ⲱ.
 - A **syllabic unit** is a syllable by itself: ⲙ̀ or ⲛ̀ (a syllabic sonorant),
   ⲉ̀, ⲓ̀ or ⲁ̀ (a vowel standing alone) and ϣ̀ (ϣ with the vowel before it). The
-  jinkim marks all six. On any other letter the jinkim is a plain mark, except
-  on an article (below).
+  jinkim marks all six. On any other consonant it marks the start of a
+  syllable (R3), on an article and elsewhere; on another vowel it is a plain
+  mark.
 - A **consonant** is every other unit, ϯ included.
 - A **nucleus** is a vowel or a syllabic unit. ϯ is a consonant for R4, but
   carries its own vowel ("ti"), so a piece holding it is never vowelless (R6).
@@ -131,6 +132,15 @@ A jinkim article stays with its noun wherever it stands: a break may fall
 before it, with one unit before the break as for R1, but never after it.
 
 > ϫⲉⲙ-ⲡ̀ϣⲓⲛⲓ, ⲙ̀-ⲫ̀ⲣⲏϯ, ⲙ̀-ⲡ̀ⲕⲁϩⲓ; ⲡ̀ϭⲟⲓⲥ and ⲡ̀ⲟⲩⲣⲟ have no break
+
+Any other consonant with a jinkim (ⲥ̀, ϩ̀, ⲕ̀, ⲭ̀, ϫ̀, ϧ̀, ⲇ̀ …, not the syllabic
+ⲙ̀, ⲛ̀, ϣ̀) begins a syllable the same way: the jinkim stands for the vowel
+before it (ⲥ̀ⲙⲟⲩ, "es-mou"), and the consonant opens the stem. A break may fall
+before it, never after it, and it carries a vowel (R6); after an article that
+R3 keeps with its noun, no break falls before it either.
+
+> ⲛⲁ-ⲥ̀ⲛⲏⲟⲩ, ⲁϥ-ⲥ̀ⲙⲟⲩ, ⲁ̀-ⲣⲓ-ϩ̀ⲙⲟⲧ, ϯ-ⲉⲕ-ⲕ̀ⲗⲏ-ⲥⲓⲁ, ⲁⲗⲉ-ⲝⲁⲛ-ⲇ̀ⲣⲓⲁ, ⲉⲧ-ⲥ̀ⲙⲁ-ⲣⲱⲟⲩⲧ;
+> ⲛ̀-ϯⲥ̀ϩⲓⲙⲓ, ⲙ̀-ⲡ̀ⲥ̀ⲙⲟⲧ
 
 **R4. Onsets.** Where one or more consonants stand between two nuclei, one break
 falls among them. A single consonant goes to the next syllable. Of two or
@@ -301,7 +311,10 @@ noun, ϧⲉⲛⲛⲓϫⲟⲙ. The same rules have to give sensible breaks in bot
   the cost of a Greek word such as ⲧⲁ̀-ⲣⲭⲏ (P4). On an article (ⲡ̀, ⲫ̀, ⲧ̀,
   ⲑ̀) the jinkim keeps the article with its noun (R3). On the other letters,
   all rare (ⲥ̀, ⲩ̀, ⲟ̀, ⲏ̀, ϥ̀ …, under 30 words in the private corpus), it is a
-  plain mark.
+  plain mark. *Proposed:* on any other consonant it begins a syllable, as on
+  an article (R3). In the liturgical books it is common (ⲥ̀ⲛⲏⲟⲩ, ϩ̀ⲙⲟⲧ, ⲥ̀ⲙⲟⲩ,
+  ⲕ̀ⲗⲏⲥⲓⲁ, ϫ̀ⲫⲟ, ϧ̀ⲣⲱⲟⲩ), and as a plain mark it breaks just after the stem's
+  first letter: ⲛⲁⲥ̀-ⲛⲏⲟⲩ, ⲁ̀-ⲣⲓϩ̀-ⲙⲟⲧ, ϯ-ⲉⲕⲕ̀-ⲗⲏ-ⲥⲓⲁ.
 - **D3.** Greek onsets (P4): for every word, or only for known loanwords? A
   pattern file cannot tell a loanword from a native word except by listing
   stems. *Settled pair by pair so far (2026-11-22):* a pair that native words

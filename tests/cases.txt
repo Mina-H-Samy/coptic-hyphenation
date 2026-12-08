@@ -115,6 +115,20 @@
 ⲙ̀-ⲫ̀ⲣⲏϯ
 ⲙ̀-ⲡ̀ⲕⲁϩⲓ
 ⲡ̀ⲟⲩⲣⲟ
+# Proposed: a consonant with a jinkim begins a syllable, as an article with a
+# jinkim does: a break may fall before it, never after it.
+ⲛⲁ-ⲥ̀ⲛⲏⲟⲩ
+ⲁϥ-ⲥ̀ⲙⲟⲩ
+ⲁ̀-ⲣⲓ-ϩ̀ⲙⲟⲧ
+ϯ-ϣⲉⲡ-ϩ̀ⲙⲟⲧ
+ϯ-ⲉⲕ-ⲕ̀ⲗⲏ-ⲥⲓⲁ
+ⲁϥ-ϫ̀ⲫⲉ
+ⲉ̀-ⲡⲁ-ϧ̀ⲣⲱⲟⲩ
+ⲁⲗⲉ-ⲝⲁⲛ-ⲇ̀ⲣⲓⲁ
+ⲉⲧ-ⲥ̀ⲙⲁ-ⲣⲱⲟⲩⲧ
+ϯ-ⲥ̀ϩⲓⲙⲓ
+ⲛ̀-ϯⲥ̀ϩⲓⲙⲓ
+ⲙ̀-ⲡ̀ⲥ̀ⲙⲟⲧ
 
 # ⲙⲉⲧ is a syllable of its own wherever it stands, before a consonant or a
 # vowel, and wins over the article rule; ⲙⲉⲑ before a consonant too.
