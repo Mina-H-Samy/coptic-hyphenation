@@ -67,6 +67,18 @@
 ⲁϥ-ⲣⲉⲕ
 ⲁⲕ-ⲗⲉⲥ
 ⲁⲥ-ⲙⲟⲩ
+# Proposed: a base ending in ⲁ keeps the pronoun ⲩ before a vowel; not
+# ⲙⲁⲩⲁⲧ= "alone" or ⲇⲁⲩⲓⲇ.
+ⲁⲩ-ⲉⲣ-ϩⲏⲧⲥ
+ⲁⲩ-ⲟⲩⲱϣⲧ
+ⲁⲩ-ⲓⲛⲓ
+ⲉⲧⲁⲩ-ⲉⲛ-ⲕⲟⲧ
+ⲛⲁⲩ-ⲉⲣ-ϩⲟϯ
+ϣⲁⲩ-ⲓⲣⲓ
+ⲉⲁⲩ-ⲉ-ⲣⲟⲩ-ⲣⲟⲙⲡⲓ
+ⲙ̀-ⲙⲁⲩⲁⲧϥ
+ⲙⲙⲁⲩⲁⲩ-ⲧⲟⲩ
+ⲛ̀-ⲇⲁⲩⲓⲇ
 # The jinkim makes ⲉ̀ a syllable by itself.
 ⲉ̀-ⲡϣⲱⲓ
 ⲉ̀-ⲧⲫⲉ

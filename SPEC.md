@@ -89,6 +89,13 @@ stays with its noun instead (R3).
 > ⲙ̀-ⲡⲓ-ϣϫⲉ, ⲛ̀-ϩⲁⲛ-ϣϣⲏⲛ, ⲛ̀-ⲛⲏ-ⲉⲑ-ⲙⲟϣⲓ, ⲙ̀-ⲡⲉⲛ-ⲓⲱⲧ, ⲛ̀-ⲁⲧ-ⲙⲡϣⲁ, ⲡⲓ-ⲁⲧ-ⲫⲱⲛϩ,
 > ⲟⲩ-ⲙⲉⲧ-ⲁⲧ-ⲙⲡϣⲁ, ⲛ̀-ⲁⲧ-ϣⲥⲁϫⲓ, ⲑⲏ-ⲉⲧⲁⲥ-ⲙⲓⲥⲓ; but ⲛⲓ-ⲟⲩⲁϩ-ⲥⲁϩⲛⲓ, ⲛ̀-ϯⲡⲁⲣ-ⲑⲉ-ⲛⲟⲥ
 
+A base ending in ⲁ with the pronoun ⲩ "they" (ⲁⲩ, ⲉⲧⲁⲩ, ⲛⲁⲩ, ϣⲁⲩ, ⲉ̀ⲁⲩ)
+keeps it before a vowel, wherever it stands, adding a break only after itself,
+although ⲩ is a vowel: the break falls at the morpheme boundary. ⲙⲁⲩⲁⲧ= "alone"
+and ⲇⲁⲩⲓⲇ are listed as exceptions.
+
+> ⲁⲩ-ⲉⲣ-ϩⲏⲧⲥ, ⲉⲧⲁⲩ-ⲉⲛ-ⲕⲟⲧ, ⲛⲁⲩ-ⲉⲣ-ϩⲟϯ; but ⲙ̀-ⲙⲁⲩⲁⲧϥ
+
 *Anywhere in a word*: ⲙⲉⲧ, the prefix of abstract nouns, is a syllable of its
 own wherever it stands, before a consonant or a vowel, with a break before it
 and after it; before a consonant it may be written ⲙⲉⲑ. It wins over the
