@@ -51,6 +51,7 @@ units = ["ⲙ̀", "ⲛ̀", "ⲉ̀", "ϣ̀", "ⲓ̀", "ⲁ̀"]
 text = "ⲡⲓ"
 meaning = "definite article, masculine singular"
 again = true
+not_in = ["ⲡⲓⲥⲣⲁⲏⲗ"]                         # ⲡ + Ἰσραήλ, as ⲉⲡⲓⲥ-ⲣⲁⲏⲗ
 
 [[prefix]]
 text = "ϯ"
@@ -63,6 +64,7 @@ decided 2026-11-20), and [articles] does that."""
 text = "ⲛⲓ"
 meaning = "definite article, plural"
 again = true
+not_in = ["ⲛⲓⲥⲣⲁⲏⲗ"]                         # ⲛ + Ἰσραηλίτης
 
 [[prefix]]
 text = "ⲟⲩ"
