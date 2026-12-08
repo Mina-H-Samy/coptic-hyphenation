@@ -157,6 +157,7 @@
 ⲛⲧⲉ-ⲛⲁ-ϣⲏⲣⲓ
 ⲛⲏ-ⲉ-ⲧⲉ-ⲛⲟⲩⲓ
 ⲛⲉ-ⲧⲉ-ⲛⲟⲩϥ
+ⲛⲉ-ⲧⲉ-ⲛⲏⲟⲩ
 # Consonant pairs decided together: an article with its noun, ϯ with what
 # follows, the start of a native stem, a Greek onset.
 ⲉⲣⲉ-ⲡϭⲟⲓⲥ
