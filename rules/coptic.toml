@@ -270,7 +270,7 @@ not_in = [
 
 # The relative written ⲉⲑ before ⲟⲩ, where ⲧ is aspirated (ⲉⲑⲟⲩⲁⲃ "holy", the
 # relative ⲉⲧ + ⲟⲩⲁⲃ): it keeps its ⲑ too, as before a consonant: ⲫⲏ-ⲉⲑ-ⲟⲩⲁⲃ,
-# ⲛⲏ-ⲉⲑ-ⲟⲩⲁⲃ, ⲉⲑ-ⲟⲩⲁⲃ, where the syllables gave ⲫⲏ-ⲉ-ⲑⲟⲩⲁⲃ.
+# ⲛⲏ-ⲉⲑ-ⲟⲩⲁⲃ, ⲉⲑ-ⲟⲩⲁⲃ, ⲉⲑ-ⲟⲩⲱ-ⲧⲉⲃ, where the syllables gave ⲫⲏ-ⲉ-ⲑⲟⲩⲁⲃ.
 [[prefix]]
 text = "ⲉⲑ"
 meaning = "relative converter before ⲟⲩ"
@@ -279,7 +279,11 @@ only_after = true
 followed_by = [["ⲟ"], ["ⲩ"]]
 not_in = [
     "ⲙⲉⲑ",                                    # [[prefix]] ⲙⲉⲑ
-    "ⲉⲑⲟⲩⲱⲧ", "ⲉⲑⲟⲩⲏⲧ", "ⲥⲉⲑⲟⲩⲉⲧ",            # ⲑⲟⲩⲱⲧ= "gather" after ⲉⲕⲉ-, ⲉϥⲉ-, ⲥⲉ-
+    # ⲑⲟⲩⲱⲧ= "gather" (ⲑⲟⲩⲏⲧ, ⲑⲟⲩⲉⲧ-) after a base in ⲉ with its pronoun
+    # (ⲉⲕⲉ-, ⲉϥⲉ-, ⲥⲉ-, ⲉⲓⲉ-, ⲉⲩⲉ-): the ⲑ is the verb's, not the relative's.
+    "ⲕⲉⲑⲟⲩⲱⲧ", "ϥⲉⲑⲟⲩⲱⲧ", "ⲥⲉⲑⲟⲩⲱⲧ", "ⲓⲉⲑⲟⲩⲱⲧ", "ⲩⲉⲑⲟⲩⲱⲧ",
+    "ⲕⲉⲑⲟⲩⲏⲧ", "ϥⲉⲑⲟⲩⲏⲧ", "ⲥⲉⲑⲟⲩⲏⲧ", "ⲓⲉⲑⲟⲩⲏⲧ", "ⲩⲉⲑⲟⲩⲏⲧ",
+    "ⲕⲉⲑⲟⲩⲉⲧ", "ϥⲉⲑⲟⲩⲉⲧ", "ⲥⲉⲑⲟⲩⲉⲧ", "ⲓⲉⲑⲟⲩⲉⲧ", "ⲩⲉⲑⲟⲩⲉⲧ",
 ]
 
 # A conjugation base with the pronoun ⲕ or ⲥ at the start of a word, before a
