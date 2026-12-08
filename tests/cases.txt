@@ -142,6 +142,21 @@
 ⲉⲧⲁⲥ-ⲕⲏⲛ
 ⲁⲥⲧⲏⲣ
 ⲁⲥⲡⲁ-ⲍⲉ-ⲥⲑⲉ
+# Proposed: the pronoun ⲧⲉⲛ "you (plural)" keeps its ⲛ before a vowel after a
+# base or a possessive ending in ⲉ; not after ⲛⲧⲉ "of", nor in ⲉⲧⲉ + ⲛⲟⲩ=.
+ⲉⲣⲉ-ⲧⲉⲛ-ⲁ-ⲣⲉϩ
+ⲉⲣⲉ-ⲧⲉⲛ-ⲉ-ϣⲱⲡⲓ
+ⲉⲣⲉ-ⲧⲉⲛ-ⲫⲱⲣϫ
+ⲁⲣⲉ-ⲧⲉⲛ-ⲟⲩⲱⲙ
+ⲡⲉ-ⲧⲉⲛ-ⲓⲱⲧ
+ⲛⲉ-ⲧⲉⲛ-ⲓⲟϯ
+ⲧⲉ-ⲧⲉⲛ-ⲉⲙⲓ
+ⲛⲛⲉ-ⲧⲉⲛ-ⲟⲩⲱⲙ
+ϣⲁ-ⲣⲉ-ⲧⲉⲛ-ⲉⲙⲓ
+ⲉⲣⲉ-ⲧⲉⲛⲟⲓ
+ⲛⲧⲉ-ⲛⲁ-ϣⲏⲣⲓ
+ⲛⲏ-ⲉ-ⲧⲉ-ⲛⲟⲩⲓ
+ⲛⲉ-ⲧⲉ-ⲛⲟⲩϥ
 # Consonant pairs decided together: an article with its noun, ϯ with what
 # follows, the start of a native stem, a Greek onset.
 ⲉⲣⲉ-ⲡϭⲟⲓⲥ

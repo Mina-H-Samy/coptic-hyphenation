@@ -128,6 +128,8 @@ class RulesFile(unittest.TestCase):
                 self.assertFalse(prefix.anywhere, prefix.text)
             else:
                 self.assertIsNone(prefix.again_followed_by, prefix.text)
+            if prefix.preceded_by:
+                self.assertTrue(prefix.anywhere, prefix.text)
         for letter in rules.sonorants:
             self.assertEqual("consonant", h.kind(letter), letter)
         for unit in rules.jinkim_articles:

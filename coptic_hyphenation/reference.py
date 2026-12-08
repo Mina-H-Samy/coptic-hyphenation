@@ -38,7 +38,7 @@ class Hyphenator:
             reverse=True,
         )
         self._inner = [
-            (units(p.text), p.followed_by, [units(e) for e in p.not_in], p.only_after)
+            (units(p.text), p.followed_by, [units(e) for e in p.not_in], p.only_after, p.preceded_by)
             for p in self.rules.prefixes
             if p.anywhere
         ]
@@ -138,13 +138,17 @@ class Hyphenator:
         if prefix_length:
             hosts.add(prefix_length)
         inside_prefix: set[int] = set()
-        for prefix, followed_by, exceptions, only_after in self._inner:
+        for prefix, followed_by, exceptions, only_after, preceded_by in self._inner:
             size = len(prefix)
             excluded = self._covered(lower, exceptions, size)
-            for i in range(n - size):
+            for i in range(len(preceded_by), n - size):
                 if i in excluded:
                     continue
-                if lower[i : i + size] == prefix and self._matches(lower, kinds, i + size, followed_by):
+                if (
+                    lower[i : i + size] == prefix
+                    and self._matches(lower, kinds, i + size, followed_by)
+                    and self._matches(lower, kinds, i - len(preceded_by), preceded_by)
+                ):
                     standalone |= {i + size} if only_after else {i, i + size}
                     hosts.add(i + size)
                     inside_prefix |= set(range(i + 1, i + size))

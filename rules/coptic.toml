@@ -41,7 +41,9 @@ units = ["ⲙ̀", "ⲛ̀", "ⲉ̀", "ϣ̀", "ⲓ̀", "ⲁ̀"]
 # counts, and no break from the onset rule falls inside it: ⲡⲉⲛ-ⲓⲱⲧ, never
 # ⲡⲉ-ⲛⲓⲱⲧ. A break after a prefix may leave one unit before it (ϯ-ⲡⲁⲣ-ⲑⲉ-ⲛⲟⲥ).
 # A prefix with "followed_by" detaches only when the units after it match, one
-# slot per unit: a list of letters, or "consonant" or "vowel".
+# slot per unit: a list of letters, or "consonant" or "vowel". A prefix that
+# detaches "anywhere" may also have "preceded_by", the same for the units
+# before it.
 #
 # A prefix with "again" also detaches at the start of a stem inside the word:
 # right after a syllabic unit or another prefix, as it would at the start of
@@ -349,6 +351,24 @@ meaning = "causative + she"
 anywhere = true
 only_after = true
 followed_by = ["consonant"]
+
+# ⲧⲉⲛ, "you (plural)", after a conjugation base or a possessive ending in ⲉ
+# (ⲉⲣⲉ-, ⲁⲣⲉ-, ⲛⲁⲣⲉ-, ⲧⲉ-, ⲛⲧⲉ-, ⲡⲉ-, ⲛⲉ-), before a vowel: it keeps its ⲛ,
+# adding a break only after itself, as it does before a consonant
+# (ⲉⲣⲉ-ⲧⲉⲛ-ⲫⲱⲣϫ): ⲉⲣⲉ-ⲧⲉⲛ-ⲁ-ⲣⲉϩ, ⲡⲉ-ⲧⲉⲛ-ⲓⲱⲧ, ⲧⲉ-ⲧⲉⲛ-ⲉⲙⲓ, where the rules
+# gave ⲉⲣⲉ-ⲧⲉ-ⲛⲁ-ⲣⲉϩ. "preceded_by" names the units before the prefix, one
+# slot per unit, here a consonant and ⲉ: after ⲛⲧⲉ "of" (ⲛⲧⲉ-ⲛⲁ-ϣⲏⲣⲓ) and
+# after the relative ⲉⲧⲉ- at the start of a word or after ⲛⲏ, ⲫⲏ (ⲛⲏ-ⲉⲧⲉ-ⲛⲟⲩⲓ
+# "those that are mine", and ⲉⲧⲉ-ⲛ̀-ⲟⲩ- joined) the same letters are not the
+# pronoun. "not_in" keeps the possessive pronoun ⲛⲟⲩ= whole after ⲡⲉⲧⲉ-, ⲛⲉⲧⲉ-.
+[[prefix]]
+text = "ⲧⲉⲛ"
+meaning = "you (plural), after a base or a possessive, before a vowel"
+anywhere = true
+only_after = true
+preceded_by = ["consonant", ["ⲉ"]]
+followed_by = ["vowel"]
+not_in = ["ⲧⲉⲛⲟⲩⲓ", "ⲧⲉⲛⲟⲩⲕ", "ⲧⲉⲛⲟⲩϥ", "ⲧⲉⲛⲟⲩⲥ", "ⲧⲉⲛⲟⲩⲟⲩ", "ⲧⲉⲛⲟⲩⲧⲉⲛ"]  # ⲉⲧⲉ + ⲛⲟⲩ= "mine, yours, his …"
 
 [[prefix]]
 text = "ⲙⲁⲣⲉⲕ"
