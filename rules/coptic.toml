@@ -434,7 +434,8 @@ with_jinkim = ["ⲡ̀", "ⲫ̀", "ⲧ̀", "ⲑ̀"]
 # before it, never after it, and it carries a vowel (R6). ⲛⲁ-ⲥ̀ⲛⲏⲟⲩ, ⲁϥ-ⲥ̀ⲙⲟⲩ,
 # ⲁ̀-ⲣⲓ-ϩ̀ⲙⲟⲧ, ϯ-ⲉⲕ-ⲕ̀ⲗⲏ-ⲥⲓⲁ, ⲁⲓ-ϫ̀ⲫⲟⲕ, where the rules gave ⲛⲁⲥ̀-ⲛⲏⲟⲩ,
 # ⲁ̀-ⲣⲓϩ̀-ⲙⲟⲧ, ϯ-ⲉⲕⲕ̀-ⲗⲏ-ⲥⲓⲁ. ⲙ̀, ⲛ̀ and ϣ̀ are syllabic units instead, and
-# ⲡ̀ ⲫ̀ ⲧ̀ ⲑ̀ are the articles above (proposed; revisits D2).
+# ⲡ̀ ⲫ̀ ⲧ̀ ⲑ̀ are the articles above (proposed; revisits D2). The jinkim must be
+# U+0300: text that writes it as U+0307 or U+0953 is folded first.
 [jinkim_onsets]
 units = ["ⲃ̀", "ⲅ̀", "ⲇ̀", "ⲍ̀", "ⲕ̀", "ⲗ̀", "ⲝ̀", "ⲣ̀", "ⲥ̀", "ⲭ̀", "ⲯ̀", "ϥ̀", "ϧ̀", "ϩ̀", "ϫ̀", "ϭ̀", "ϯ̀"]
 
