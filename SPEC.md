@@ -98,7 +98,8 @@ wherever they stand; they add a break only after themselves, because the same
 letters also end the relative ⲉⲧⲉ- with a pronoun. The relative converter ⲉⲧ-
 before a consonant, written ⲉⲑ- before some, keeps its ⲧ wherever it stands,
 also adding a break only after itself; not inside ⲙⲉⲧ, and ⲉⲑ not before ⲣ,
-where ⲉⲑⲣⲉ- is ⲉ + the causative ⲑⲣⲉ-. The causative with the pronoun ⲕ or ⲥ,
+where ⲉⲑⲣⲉ- is ⲉ + the causative ⲑⲣⲉ-. Written ⲉⲑ before ⲟⲩ, it keeps its ⲑ
+too (ⲉⲑ-ⲟⲩⲁⲃ, ⲫⲏ-ⲉⲑ-ⲟⲩⲁⲃ, ⲡⲉⲑ-ⲟⲩⲁⲃ), but not in ⲑⲟⲩⲱⲧ= "gather". The causative with the pronoun ⲕ or ⲥ,
 ⲑⲣⲉⲕ and ⲑⲣⲉⲥ, keeps its pronoun before a consonant, wherever it stands, adding
 a break only after itself.
 
@@ -192,7 +193,7 @@ the list as *pinned* until they are weighed the same way (D4).
 - at least 1 unit before a break made by R1 or R2 (ϯ-ⲡⲁⲣ-ⲑⲉ-ⲛⲟⲥ, ⲉ-ⲡϣⲱⲓ);
 - at least 3 units after any break (ϯ-ⲙⲉⲧ-ⲟⲩⲣⲟ, not ϯ-ⲙⲉⲧ-ⲟⲩ-ⲣⲟ).
 
-> ⲛⲉⲙ, ⲁⲙⲏⲛ and ⲉⲑⲟⲩⲁⲃ have no break; ⲛⲓ-ⲉ-ⲛⲉϩ and ⲫⲏ-ⲉ-ⲑⲟⲩⲁⲃ do.
+> ⲛⲉⲙ, ⲁⲙⲏⲛ and ⲉⲙⲁϣⲱ have no break; ⲛⲓ-ⲉ-ⲛⲉϩ and ⲫⲏ-ⲉⲑ-ⲟⲩⲁⲃ do.
 
 **R6. No lone consonants.** No piece between two breaks may be left without a
 nucleus (or a letter that carries a vowel: ϯ or a jinkim article). Where the
