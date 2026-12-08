@@ -242,8 +242,11 @@ not_in = ["ⲁⲛⲉⲥⲧⲏ"]                           # ἀνέστη
 
 # The same possessives before a vowel, at the start of a word or a stem: the
 # possessor still goes with the article (ⲡⲉⲕ-ⲓⲱⲧ, ⲙ̀-ⲡⲉϥ-ⲓⲱⲧ, ⲛⲉⲕ-ⲉⲛⲧⲟⲗⲏ), as
-# ⲡⲉⲛ- does (ⲡⲉⲛ-ⲓⲱⲧ). Only there: inside a word the same letters end the
-# relative ⲉⲧⲉ- with a pronoun (ⲉⲧⲉϥ-ⲉ̀-) and other morphemes. Not ⲡⲉⲥ, ⲧⲉⲥ
+# ⲡⲉⲛ- does (ⲡⲉⲛ-ⲓⲱⲧ). Only there: deeper inside a word the same letters end
+# the relative ⲉⲧⲉ- with a pronoun (ⲉⲧⲉϥ-ⲉ̀-) and other morphemes. The start of a
+# stem includes the place after ⲙ̀, ⲛ̀ or ⲉ̀, where the same letters are also a
+# base with its pronoun, which keeps it too: the conjunctive ⲛ̀-ⲧⲉϥ-ⲟⲩⲱⲙ, the
+# negative perfect ⲙ̀-ⲡⲉϥ-ⲉⲣ-, the negative optative ⲛ̀-ⲛⲉⲕ-ⲓⲛⲓ. Not ⲡⲉⲥ, ⲧⲉⲥ
 # or ⲛⲉⲥ: before a vowel ⲥ more often begins the noun after the article ⲡⲉ-,
 # ⲧⲉ-, ⲛⲉ- (ⲡⲉ-ⲥⲱ-ⲧⲏⲣ, ⲧⲉ-ⲥⲱⲛⲓ, ⲡⲉ-ⲥⲏⲧ) or a native stem (ⲉⲑ-ⲛⲉ-ⲥⲱⲥ).
 [[prefix]]
@@ -263,6 +266,7 @@ text = "ⲧⲉⲕ"
 meaning = "possessive article, your (feminine possessed), before a vowel"
 followed_by = ["vowel"]
 again = true
+not_in = ["ϣ̀ⲧⲉⲕⲟ", "ϣ̀ⲧⲉⲕⲱ"]                     # ϣ̀ⲧⲉⲕⲟ "prison"
 
 [[prefix]]
 text = "ⲧⲉϥ"

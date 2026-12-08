@@ -151,6 +151,8 @@
 ⲡⲉ-ⲥⲱ-ⲧⲏⲣ
 ⲧⲉ-ⲥⲱⲛⲓ
 ⲉⲑ-ⲛⲉ-ⲥⲱⲥ
+ⲛⲓ-ϣ̀-ⲧⲉ-ⲕⲱⲟⲩ
+ⲛ̀-ⲧⲉϥ-ⲟⲩⲱⲙ
 # A conjugation base keeps its pronoun at the start of a word; Greek words that
 # open with the same letters do not.
 ⲁⲥ-ⲧⲱⲛⲥ
