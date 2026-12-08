@@ -360,6 +360,18 @@ text = "ⲙⲁⲣⲉⲥ"
 meaning = "jussive base + she"
 followed_by = ["consonant"]
 
+# ⲣⲉϥ before a vowel, wherever it stands: the agent prefix ⲣⲉϥ- (ⲛⲓ-ⲣⲉϥ-ⲉⲣ-ⲛⲟⲃⲓ
+# "the sinners", P3), or a base ending in ⲣⲉ with the pronoun ϥ (ⲙⲁ-ⲣⲉϥ-ⲉⲣ-ϩⲟϯ,
+# ⲉⲑⲣⲉϥ-ⲟⲩⲱⲙ). Either way ϥ goes with what precedes, adding a break only after
+# it, where the syllables gave ⲛⲓ-ⲣⲉ-ϥⲉⲣ-ⲛⲟⲃⲓ. Not before ϥⲓ ⲁ̀ϩⲟⲙ "sigh".
+[[prefix]]
+text = "ⲣⲉϥ"
+meaning = "agent prefix, or a base in ⲣⲉ- with the pronoun ϥ, before a vowel"
+anywhere = true
+only_after = true
+followed_by = ["vowel"]
+not_in = ["ⲣⲉϥⲓⲁ̀ϩⲟⲙ", "ⲣⲉϥⲓⲁϩⲟⲙ"]                # ⲉⲣⲉ + ϥⲓ ⲁ̀ϩⲟⲙ "sigh"
+
 [[prefix]]
 text = "ⲉ̀ⲁⲕ"
 meaning = "circumstantial past base + you (masculine)"

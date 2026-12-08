@@ -123,6 +123,14 @@
 ⲟⲩ-ⲙⲉⲧ-ⲁⲧ-ⲥⲃⲱ
 ⲧⲉⲕ-ⲙⲉⲧ-ⲁ-ⲅⲁ-ⲑⲟⲥ
 ⲡⲓ-ⲙⲉⲧ-ⲣⲉϥ-ϣⲉⲙϣⲓ
+# Proposed: ⲣⲉϥ before a vowel keeps its ϥ, the agent prefix or a base in ⲣⲉ-
+# with the pronoun ϥ.
+ⲛⲓ-ⲣⲉϥ-ⲉⲣ-ⲛⲟⲃⲓ
+ⲛ̀-ⲣⲉϥ-ⲉⲣ-ⲛⲟⲃⲓ
+ⲟⲩ-ⲙⲉⲧ-ⲣⲉϥ-ⲱⲟⲩ
+ⲙⲁ-ⲣⲉϥ-ⲉⲣ-ϩⲟϯ
+ⲉⲑⲣⲉϥ-ⲟⲩⲱⲙ
+ⲉⲣⲉ-ϥⲓⲁ-ϩⲟⲙ
 ⲉⲣ-ⲙⲉⲑⲣⲉ
 # Greek words with the same letters break as Greek.
 ϯ-ⲙⲉ-ⲧⲁ-ⲛⲟⲓⲁ
@@ -175,7 +183,7 @@
 ⲡⲓ-ⲁⲧ-ⲫⲱⲛϩ
 ⲟⲩ-ⲙⲉⲧ-ⲁⲧ-ⲙⲡϣⲁ
 ⲛ̀-ⲁⲧ-ϣⲥⲁϫⲓ
-ϯ-ⲛⲁ-ⲑⲣⲉ-ϥⲁ-ϣⲁⲓ
+ϯ-ⲛⲁ-ⲑⲣⲉϥ-ⲁ-ϣⲁⲓ
 ϯ-ⲛⲁ-ⲧⲫⲱⲟⲩ
 # After a syllabic unit or another prefix the articles detach again; ⲟⲩ only
 # before a consonant there.

@@ -100,7 +100,9 @@ before a consonant, written ⲉⲑ- before some, keeps its ⲧ wherever it stand
 also adding a break only after itself; not inside ⲙⲉⲧ, and ⲉⲑ not before ⲣ,
 where ⲉⲑⲣⲉ- is ⲉ + the causative ⲑⲣⲉ-. The causative with the pronoun ⲕ or ⲥ,
 ⲑⲣⲉⲕ and ⲑⲣⲉⲥ, keeps its pronoun before a consonant, wherever it stands, adding
-a break only after itself.
+a break only after itself. ⲣⲉϥ before a vowel, the agent prefix ⲣⲉϥ- or a base ending in
+ⲣⲉ with the pronoun ϥ, keeps its ϥ wherever it stands, adding a break only after
+itself: ⲛⲓ-ⲣⲉϥ-ⲉⲣ-ⲛⲟⲃⲓ, ⲙⲁ-ⲣⲉϥ-ⲉⲣ-ϩⲟϯ.
 
 > ⲉϯ-ⲙⲉⲧ-ⲣⲱⲙⲓ, ϯ-ⲙⲉⲧ-ⲟⲩⲣⲟ, ⲟⲩ-ⲙⲉⲧ-ⲁⲧ-ⲥⲃⲱ, ⲛ̀-ϯ-ⲙⲉⲑ-ⲙⲏⲓ; ⲡⲉⲕ-ⲗⲁⲟⲥ,
 > ⲙ̀-ⲡⲉⲥ-ⲃⲓⲟⲥ, ⲛ̀-ⲛⲉⲥ-ⲡⲩⲗⲏ; ⲉⲧ-ⲥⲙⲟⲩ, ⲛⲏ-ⲉⲧ-ⲥϩⲟⲩⲟⲣⲧ, ⲡⲉⲧ-ⲥϣⲉ, ⲛⲏ-ⲉⲧ-ⲫⲱ-ϣⲉⲛ;
@@ -251,8 +253,8 @@ inside one morpheme, opening one, or straddling a morpheme boundary.
 others broke by syllable: ⲙⲉ-ⲧⲟⲩⲣⲟ (morphemes ⲙⲉⲧ-ⲟⲩⲣⲟ), ⲣⲉ-ϥⲉⲣ-ⲛⲟⲃⲓ
 (ⲣⲉϥ-ⲉⲣ-ⲛⲟⲃⲓ). *Settled 2026-11-22 for ⲙⲉⲧ, the possessives, the relative ⲉⲧ-,
 ⲁⲧ- and the articles at the start of a stem* (R2: ϯ-ⲙⲉⲧ-ⲟⲩⲣⲟ, ⲡⲉⲕ-ⲗⲁⲟⲥ,
-ⲛⲏ-ⲉⲧ-ⲥϩⲟⲩⲟⲣⲧ, ⲡⲓ-ⲁⲧ-ⲫⲱⲛϩ, ⲙ̀-ⲡⲓ-ϣϫⲉ). Other inner morphemes, such as ⲣⲉϥ- and
-ϣⲉⲡ-, still break by syllable. Before a vowel the article ⲟⲩ also splits native
+ⲛⲏ-ⲉⲧ-ⲥϩⲟⲩⲟⲣⲧ, ⲡⲓ-ⲁⲧ-ⲫⲱⲛϩ, ⲙ̀-ⲡⲓ-ϣϫⲉ). ⲣⲉϥ- before a vowel is proposed (R2);
+ϣⲉⲡ- still breaks by syllable. Before a vowel the article ⲟⲩ also splits native
 stems that begin with ⲟⲩ at the start of a word (ⲟⲩ-ⲱⲛϩ, ⲟⲩ-ⲁϩ-ⲥⲁϩⲛⲓ): 55 of
 the 137 such words of the private corpus that Coptic SCRIPTORIUM divides.
 
