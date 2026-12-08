@@ -110,6 +110,11 @@ A Greek word or name that holds the same letters is listed with its prefix as
 an exception, and breaks as if the prefix were not there: ϯ-ⲙⲉ-ⲧⲁ-ⲛⲟⲓⲁ,
 ⲉⲩ-ⲙⲉ-ⲧⲁ-ⲗⲩⲙ-ⲯⲓⲥ, ⲁⲥⲧⲏⲣ, ⲁⲥⲡⲁ-ⲍⲉ-ⲥⲑⲉ, ⲡⲉ-ⲧⲣⲟⲥ, ⲛ̀-ⲉ-ⲧⲁ-ⲥⲙⲟⲥ.
 
+A base ending in ⲁ with the pronoun ϥ (ⲁϥ, ⲉⲧⲁϥ, ⲛⲁϥ, ϣⲁϥ) keeps it before a
+vowel, wherever it stands, adding a break only after itself: ⲁϥ-ⲉⲣ-ϩⲏⲧⲥ,
+ⲉⲧⲁϥ-ⲟⲩⲱⲛϩ; ϥ is never Greek, so no Greek word is caught, and the verbs ϥⲓ ⲁ̀ϩⲟⲙ
+and ϥⲟⲧ after ⲛⲁ- are listed as exceptions.
+
 **R3. Articles.** When the consonants that follow a syllabic unit or a
 word-initial prefix begin with a one-letter article, they all go with the next
 syllable: the article stays with its noun, and R4 makes no break among them.
@@ -146,7 +151,7 @@ jinkim: in a run of three or more consonants whose last two are not a listed
 pair, the next syllable takes the last two when the first of them is ⲙ or ⲛ.
 After a vowel the sonorant ends the syllable as before.
 
-> ⲁϥ-ⲙⲧⲟⲛ, ⲉⲣ-ⲙⲕⲁϩ, ϣⲉⲡ-ⲙⲕⲁϩ, ⲁϥ-ⲛⲕⲟⲧ, ⲣⲉⲙ-ⲛϫⲱⲓⲗⲓ; but ⲁϥⲉⲙ-ⲧⲟⲛ, ⲁⲛ-ⲕⲟⲧ
+> ⲁϥ-ⲙⲧⲟⲛ, ⲉⲣ-ⲙⲕⲁϩ, ϣⲉⲡ-ⲙⲕⲁϩ, ⲁϥ-ⲛⲕⲟⲧ, ⲣⲉⲙ-ⲛϫⲱⲓⲗⲓ; but ⲁϥ-ⲉⲙ-ⲧⲟⲛ, ⲁⲛ-ⲕⲟⲧ
 
 The onset list is in the rules file. It was started from nothing on
 2026-11-20, and on 2026-11-22 every pair was weighed by where the morphemes
