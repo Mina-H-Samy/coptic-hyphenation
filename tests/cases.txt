@@ -135,6 +135,22 @@
 ⲛ̀-ⲛⲉⲥ-ⲡⲩⲗⲏ
 ⲡⲉϥ-ⲧϩⲉⲙⲕⲟ
 ⲉⲧⲉϥ-ⲛⲁ-ⲑⲁ-ⲙⲓⲟϥ
+# Proposed: ⲡⲉⲕ ⲡⲉϥ ⲧⲉⲕ ⲧⲉϥ ⲛⲉⲕ ⲛⲉϥ keep their possessor before a vowel too, at
+# the start of a word or a stem, as ⲡⲉⲛ- does; ⲡⲉⲥ ⲧⲉⲥ ⲛⲉⲥ do not, because ⲥ
+# often begins the noun after ⲡⲉ-, ⲧⲉ-, ⲛⲉ- or a native stem.
+ⲡⲉⲕ-ⲓⲱⲧ
+ⲡⲉϥ-ⲓⲱⲧ
+ⲙ̀-ⲡⲉϥ-ⲓⲱⲧ
+ⲛⲉⲕ-ⲉⲛ-ⲧⲟⲗⲏ
+ⲛⲉϥ-ⲁⲅ-ⲅⲉ-ⲗⲟⲥ
+ⲧⲉϥ-ⲁⲫⲉ
+ⲡⲉⲕ-ⲟⲩ-ϫⲁⲓ
+ⲛⲉⲕ-ⲉ-ⲃⲓⲁⲓⲕ
+ⲡⲉⲕ-ⲉⲣ-ⲫⲉⲓ
+ⲡⲉϥⲏⲓ
+ⲡⲉ-ⲥⲱ-ⲧⲏⲣ
+ⲧⲉ-ⲥⲱⲛⲓ
+ⲉⲑ-ⲛⲉ-ⲥⲱⲥ
 # A conjugation base keeps its pronoun at the start of a word; Greek words that
 # open with the same letters do not.
 ⲁⲥ-ⲧⲱⲛⲥ

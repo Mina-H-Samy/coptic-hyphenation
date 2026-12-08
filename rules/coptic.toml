@@ -240,6 +240,48 @@ only_after = true
 followed_by = ["consonant"]
 not_in = ["ⲁⲛⲉⲥⲧⲏ"]                           # ἀνέστη
 
+# The same possessives before a vowel, at the start of a word or a stem: the
+# possessor still goes with the article (ⲡⲉⲕ-ⲓⲱⲧ, ⲙ̀-ⲡⲉϥ-ⲓⲱⲧ, ⲛⲉⲕ-ⲉⲛⲧⲟⲗⲏ), as
+# ⲡⲉⲛ- does (ⲡⲉⲛ-ⲓⲱⲧ). Only there: inside a word the same letters end the
+# relative ⲉⲧⲉ- with a pronoun (ⲉⲧⲉϥ-ⲉ̀-) and other morphemes. Not ⲡⲉⲥ, ⲧⲉⲥ
+# or ⲛⲉⲥ: before a vowel ⲥ more often begins the noun after the article ⲡⲉ-,
+# ⲧⲉ-, ⲛⲉ- (ⲡⲉ-ⲥⲱ-ⲧⲏⲣ, ⲧⲉ-ⲥⲱⲛⲓ, ⲡⲉ-ⲥⲏⲧ) or a native stem (ⲉⲑ-ⲛⲉ-ⲥⲱⲥ).
+[[prefix]]
+text = "ⲡⲉⲕ"
+meaning = "possessive article, your (masculine singular), before a vowel"
+followed_by = ["vowel"]
+again = true
+
+[[prefix]]
+text = "ⲡⲉϥ"
+meaning = "possessive article, his, before a vowel"
+followed_by = ["vowel"]
+again = true
+
+[[prefix]]
+text = "ⲧⲉⲕ"
+meaning = "possessive article, your (feminine possessed), before a vowel"
+followed_by = ["vowel"]
+again = true
+
+[[prefix]]
+text = "ⲧⲉϥ"
+meaning = "possessive article, his (feminine possessed), before a vowel"
+followed_by = ["vowel"]
+again = true
+
+[[prefix]]
+text = "ⲛⲉⲕ"
+meaning = "possessive article, your (plural possessed), before a vowel"
+followed_by = ["vowel"]
+again = true
+
+[[prefix]]
+text = "ⲛⲉϥ"
+meaning = "possessive article, his (plural possessed), before a vowel"
+followed_by = ["vowel"]
+again = true
+
 # The relative converter ⲉⲧ- before a consonant, written ⲉⲑ- before some, keeps
 # its ⲧ wherever it stands: at the start of a word, after an article (ⲡⲉⲧ-,
 # ⲛⲉⲧ-, ⲫⲏ-ⲉⲧ-, ⲛⲏ-ⲉⲧ-) or deeper inside (decided 2026-11-22): ⲉⲧ-ⲥⲙⲟⲩ,
