@@ -64,8 +64,9 @@ Orthodox Church. Other dialects are an open decision (D6).
 stands and more follows, a break may fall after it, with one unit before the
 break (R5), and R4 makes no break inside it. There are two kinds.
 
-*At the start of a word*: the articles ⲡⲓ, ϯ, ⲛⲓ, ⲟⲩ, ϩⲁⲛ, ⲫⲏ, ⲛⲏ, the
-possessives ⲡⲉⲛ, ⲧⲉⲛ, ⲛⲉⲛ, the relative ⲑⲏ before the relative ⲉ-, ⲁⲧ-
+*At the start of a word*: the articles ⲡⲓ, ϯ, ⲛⲓ, ⲟⲩ, ϩⲁⲛ, the
+possessives ⲡⲉⲛ, ⲧⲉⲛ, ⲛⲉⲛ, the relatives ⲫⲏ and ⲛⲏ before the relative ⲉ- or
+ⲁⲧ- (not ⲫⲏⲟⲩⲓ "heavens"), the relative ⲑⲏ before the relative ⲉ-, ⲁⲧ-
 "without" before a consonant (written ⲁⲑ before some, but ⲁⲑⲣ is ⲁ + the
 causative ⲑⲣⲉ-), and a conjugation base with the pronoun ⲕ or ⲥ before a
 consonant, which keeps the pronoun with its base: ⲁⲕ, ⲁⲥ, ⲉⲕ, ⲉⲥ, ϣⲁⲕ, ϣⲁⲥ,

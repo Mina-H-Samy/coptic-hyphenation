@@ -78,14 +78,19 @@ text = "ϩⲁⲛ"
 meaning = "indefinite article, plural"
 again = true
 
+# ⲫⲏ and ⲛⲏ detach only before the relative ⲉ- (also overlined, ⲛⲏ-ⲉ̅ⲑ̅ⲩ̅) or
+# ⲁⲧ- "without" (ⲫⲏ-ⲁⲑ-ⲛⲁⲩ): before ⲟⲩ, ⲫⲏ begins ⲫⲏⲟⲩⲓ "heavens" (ⲛⲓ-ⲫⲏⲟⲩⲓ,
+# not ⲛⲓ-ⲫⲏ-ⲟⲩⲓ), and ⲛⲏ begins ⲛⲏⲟⲩⲧ, ⲛⲏⲓ "to me".
 [[prefix]]
 text = "ⲫⲏ"
 meaning = "relative, masculine singular (he who)"
+followed_by = [["ⲉ", "ⲉ\u0305", "ⲉ\ufe26", "ⲁ"]]
 again = true
 
 [[prefix]]
 text = "ⲛⲏ"
 meaning = "relative, plural (those who)"
+followed_by = [["ⲉ", "ⲉ\u0305", "ⲉ\ufe26", "ⲁ"]]
 again = true
 
 [[prefix]]
