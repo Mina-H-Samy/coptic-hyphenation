@@ -192,11 +192,17 @@ class Hyphenator:
                     onset_rule.add(end - 1)
             i = end
 
+        overlined = {i for i, u in enumerate(us) if any(m in u for m in r.overline_marks)}
         breaks = {b for b in standalone if b >= r.min_before_syllable}
         breaks |= {
             b
             for b in onset_rule
-            if b >= r.min_before and b >= prefix_length and b not in held and b not in inside_prefix
+            if b >= r.min_before
+            and b >= prefix_length
+            and b not in held
+            and b not in inside_prefix
+            and b - 1 not in overlined
+            and b not in overlined
         }
         breaks = {b for b in breaks if n - b >= r.min_after and b not in after_article}
         if not r.lone_consonants:
