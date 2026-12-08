@@ -421,14 +421,39 @@ not_in = ["ⲙ̀ⲡⲁⲥⲛⲟϥ"]                          # ⲙ̀ + ⲡⲁ "m
 # ⲛⲁϥ-ⲉⲣ-ⲙⲉⲑⲣⲉ, ϣⲁϥ-ⲉ-ⲣⲟⲩⲱⲓⲛⲓ, not ⲁϥⲉⲣ-ϩⲏⲧⲥ, ⲉⲧⲁ-ϥⲟⲩⲱⲛϩ. ϥ is never Greek,
 # so no Greek word holds these letters. "not_in" lists the native verbs that
 # begin with ϥ after ⲛⲁ- "will", ⲛ̀ⲧⲁ- or ⲡⲁ- "my": ϥⲓ ⲁ̀ϩⲟⲙ "sigh", ϥⲟⲧ, ϥⲟϯ
-# "wipe" (ⲛⲁ-ϥⲓ-ⲁ̀-ϩⲟⲙ, ⲛⲁ-ϥⲟ-ⲧⲟⲩ).
+# "wipe" (ⲛⲁ-ϥⲓ-ⲁ̀-ϩⲟⲙ, ⲛⲁ-ϥⲟ-ⲧⲟⲩ), and the native nouns ϣⲁϥⲉⲩ "deserts"
+# and ⲁϥⲟⲩⲓ "hairs" (ⲛⲓ-ⲁ-ϥⲟⲩⲓ).
 [[prefix]]
 text = "ⲁϥ"
 meaning = "a base in ⲁ- with the pronoun ϥ, before a vowel"
 anywhere = true
 only_after = true
 followed_by = ["vowel"]
-not_in = ["ⲁϥⲓⲁ̀ϩⲟⲙ", "ⲁϥⲓⲁϩⲟⲙ", "ⲁϥⲟⲧ", "ⲁϥⲟϯ"]
+not_in = [
+    "ⲁϥⲓⲁ̀ϩⲟⲙ", "ⲁϥⲓⲁϩⲟⲙ", "ⲁϥⲟⲧ", "ⲁϥⲟϯ",     # ⲛⲁ-, ⲡⲁ- + ϥⲓ ⲁ̀ϩⲟⲙ, ϥⲟⲧ
+    "ⲛⲁϥ",                                    # inside a word, ⲛⲁ- "will" + a ϥ-verb
+    "ϣⲁϥⲉⲩ", "ⲁϥⲟⲩⲓ", "ⲁϥⲟⲩⲓ̀", "ⲁϥⲓⲟⲩⲓ",     # ϣⲁϥⲉⲩ "deserts", ⲁϥⲟⲩⲓ "hairs"
+]
+
+# The imperfect ⲛⲁϥ- and the circumstantial imperfect ⲉ̀ⲛⲁϥ- at the start of a
+# word, before a vowel: after a subject (ϯ-ⲛⲁ-, ⲥⲉ-ⲛⲁ-) the same letters are
+# ⲛⲁ- "will" + a verb in ϥ (ϯ-ⲛⲁ-ϥⲱϯ), so the rule above skips ⲛⲁϥ and these
+# take the imperfect at the start of a word: ⲛⲁϥ-ⲉⲣ-ⲙⲉⲑⲣⲉ, ⲛⲁϥ-ⲟⲩⲱϣ.
+[[prefix]]
+text = "ⲛⲁϥ"
+meaning = "imperfect base + he, before a vowel"
+followed_by = ["vowel"]
+not_in = ["ⲛⲁϥⲓⲁ̀ϩⲟⲙ", "ⲛⲁϥⲓⲁϩⲟⲙ", "ⲛⲁϥⲟⲧ", "ⲛⲁϥⲟϯ"]      # ⲛⲁ- "will" + ϥⲓ ⲁ̀ϩⲟⲙ, ϥⲟⲧ
+
+[[prefix]]
+text = "ⲉ̀ⲛⲁϥ"
+meaning = "circumstantial imperfect base + he, before a vowel"
+followed_by = ["vowel"]
+
+[[prefix]]
+text = "ⲉⲛⲁϥ"
+meaning = "circumstantial imperfect base + he, before a vowel, without the jinkim"
+followed_by = ["vowel"]
 
 # One-letter articles. When the consonants after a word-initial syllabic unit
 # or prefix begin with one of these, they all go with the next syllable: the
