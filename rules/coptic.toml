@@ -389,11 +389,13 @@ not_in = ["ⲉⲁⲥⲧⲏⲣ", "ⲉⲁⲥⲧⲉⲣ", "ⲉⲁⲥⲧⲣ", "ⲉⲁ
 text = "ⲙ̀ⲡⲉⲣ"
 meaning = "negative imperative, before a vowel"
 followed_by = ["vowel"]
+not_in = ["ⲙ̀ⲡⲉⲣⲓⲉⲣⲅ"]                       # ⲙ̀ + περίεργος
 
 [[prefix]]
 text = "ⲙⲡⲉⲣ"
 meaning = "negative imperative without the jinkim, before a vowel"
 followed_by = ["vowel"]
+not_in = ["ⲙⲡⲉⲣⲓⲉⲣⲅ"]                        # ⲙ + περίεργος
 
 [[prefix]]
 text = "ⲉ̀ⲛⲁⲕ"
