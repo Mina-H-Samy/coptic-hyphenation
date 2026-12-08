@@ -415,6 +415,21 @@ meaning = "negative past base + she"
 followed_by = ["consonant"]
 not_in = ["ⲙ̀ⲡⲁⲥⲛⲟϥ"]                          # ⲙ̀ + ⲡⲁ "my" + ⲥⲛⲟϥ
 
+# A base ending in ⲁ with the pronoun ϥ, before a vowel, wherever it stands
+# (ⲁ-, ⲉⲧⲁ-, ⲛⲁ-, ϣⲁ-, ⲉ̀ⲁ-): ϥ goes with its base, adding a break only after it,
+# where the syllables took it into the verb: ⲁϥ-ⲉⲣ-ϩⲏⲧⲥ, ⲉⲧⲁϥ-ⲟⲩⲱⲛϩ,
+# ⲛⲁϥ-ⲉⲣ-ⲙⲉⲑⲣⲉ, ϣⲁϥ-ⲉ-ⲣⲟⲩⲱⲓⲛⲓ, not ⲁϥⲉⲣ-ϩⲏⲧⲥ, ⲉⲧⲁ-ϥⲟⲩⲱⲛϩ. ϥ is never Greek,
+# so no Greek word holds these letters. "not_in" lists the native verbs that
+# begin with ϥ after ⲛⲁ- "will", ⲛ̀ⲧⲁ- or ⲡⲁ- "my": ϥⲓ ⲁ̀ϩⲟⲙ "sigh", ϥⲟⲧ, ϥⲟϯ
+# "wipe" (ⲛⲁ-ϥⲓ-ⲁ̀-ϩⲟⲙ, ⲛⲁ-ϥⲟ-ⲧⲟⲩ).
+[[prefix]]
+text = "ⲁϥ"
+meaning = "a base in ⲁ- with the pronoun ϥ, before a vowel"
+anywhere = true
+only_after = true
+followed_by = ["vowel"]
+not_in = ["ⲁϥⲓⲁ̀ϩⲟⲙ", "ⲁϥⲓⲁϩⲟⲙ", "ⲁϥⲟⲧ", "ⲁϥⲟϯ"]
+
 # One-letter articles. When the consonants after a word-initial syllabic unit
 # or prefix begin with one of these, they all go with the next syllable: the
 # article stays with its noun (ⲙ̀-ⲫⲛⲟⲩϯ, ⲙ̀-ⲡϭⲟⲓⲥ, ⲉ̀-ⲡϣⲱⲓ), and the onset rule
